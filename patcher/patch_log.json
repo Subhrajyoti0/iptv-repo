@@ -1,11 +1,11 @@
 [
   {
-    "timestamp": "2026-11-30T18:06:52.754Z",
+    "timestamp": "2026-12-01T08:33:30.919Z",
     "xml_display_name": "Zee Telugu HD",
     "old_channel_id": "0-9-zeetelugu",
     "new_channel_id": "ZeeTelugu.in@HD",
     "confidence": 0.99,
-    "method": "strict-weighted",
+    "method": "exact-display-name",
     "evaluated": {
       "xmlMeta": {
         "rawName": "Zee Telugu HD",
@@ -23,7 +23,7 @@
         }
       },
       "chosenMeta": {
-        "rawName": "Zee Telugu HD (720p)",
+        "rawName": "Zee Telugu HD (576p)",
         "brand": "zee",
         "language": "te",
         "genre": "general",
@@ -49,12 +49,12 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.765Z",
+    "timestamp": "2026-12-01T08:33:30.930Z",
     "xml_display_name": "Zee Telugu",
     "old_channel_id": "0-9-9z5383485",
     "new_channel_id": "ZeeTelugu.in@HD",
     "confidence": 0.966,
-    "method": "strict-weighted",
+    "method": "exact-display-name",
     "evaluated": {
       "xmlMeta": {
         "rawName": "Zee Telugu",
@@ -72,7 +72,7 @@
         }
       },
       "chosenMeta": {
-        "rawName": "Zee Telugu HD (720p)",
+        "rawName": "Zee Telugu HD (576p)",
         "brand": "zee",
         "language": "te",
         "genre": "general",
@@ -98,105 +98,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.776Z",
-    "xml_display_name": "Zee Tamil HD",
-    "old_channel_id": "0-9-zeetamil",
-    "new_channel_id": "ZeeTamil.in@HD",
-    "confidence": 0.99,
-    "method": "exact-display-name",
-    "evaluated": {
-      "xmlMeta": {
-        "rawName": "Zee Tamil HD",
-        "brand": "zee",
-        "language": "ta",
-        "genre": "general",
-        "family": "tamil",
-        "region": null,
-        "quality": "hd",
-        "parsedId": {
-          "raw": "",
-          "baseId": "",
-          "region": null,
-          "quality": null
-        }
-      },
-      "chosenMeta": {
-        "rawName": "Zee Tamil HD (720p)",
-        "brand": "zee",
-        "language": "ta",
-        "genre": "general",
-        "family": "tamil",
-        "region": "in",
-        "quality": "hd",
-        "parsedId": {
-          "raw": "ZeeTamil.in@HD",
-          "baseId": "ZeeTamil",
-          "region": "in",
-          "quality": "hd"
-        }
-      },
-      "scoreBreakdown": {
-        "finalScore": 0.99,
-        "scoreName": 1,
-        "familyScore": 1,
-        "regionScore": 0.9,
-        "qualityScore": 1,
-        "languageScore": 1,
-        "genreScore": 1
-      }
-    }
-  },
-  {
-    "timestamp": "2026-11-30T18:06:52.787Z",
-    "xml_display_name": "Zee Tamil",
-    "old_channel_id": "0-9-9z5383487",
-    "new_channel_id": "ZeeTamil.in@HD",
-    "confidence": 0.966,
-    "method": "exact-display-name",
-    "evaluated": {
-      "xmlMeta": {
-        "rawName": "Zee Tamil",
-        "brand": "zee",
-        "language": "ta",
-        "genre": "general",
-        "family": "tamil",
-        "region": null,
-        "quality": null,
-        "parsedId": {
-          "raw": "",
-          "baseId": "",
-          "region": null,
-          "quality": null
-        }
-      },
-      "chosenMeta": {
-        "rawName": "Zee Tamil HD (720p)",
-        "brand": "zee",
-        "language": "ta",
-        "genre": "general",
-        "family": "tamil",
-        "region": "in",
-        "quality": "hd",
-        "parsedId": {
-          "raw": "ZeeTamil.in@HD",
-          "baseId": "ZeeTamil",
-          "region": "in",
-          "quality": "hd"
-        }
-      },
-      "scoreBreakdown": {
-        "finalScore": 0.966,
-        "scoreName": 1,
-        "familyScore": 1,
-        "regionScore": 0.9,
-        "qualityScore": 0.7,
-        "languageScore": 1,
-        "genreScore": 1
-      }
-    }
-  },
-  {
-    "timestamp": "2026-11-30T18:06:52.799Z",
+    "timestamp": "2026-12-01T08:33:30.942Z",
     "xml_display_name": "Zee Marathi HD",
     "old_channel_id": "0-9-zeemarathi",
     "new_channel_id": "ZeeMarathi.in@HD",
@@ -245,7 +147,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.810Z",
+    "timestamp": "2026-12-01T08:33:30.952Z",
     "xml_display_name": "Zee Marathi",
     "old_channel_id": "0-9-9z5383486",
     "new_channel_id": "ZeeMarathi.in@HD",
@@ -294,7 +196,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.821Z",
+    "timestamp": "2026-12-01T08:33:30.963Z",
     "xml_display_name": "Zee Kannada HD",
     "old_channel_id": "0-9-zeekannada",
     "new_channel_id": "ZeeKannada.in@HD",
@@ -343,7 +245,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.831Z",
+    "timestamp": "2026-12-01T08:33:30.973Z",
     "xml_display_name": "Zee Kannada",
     "old_channel_id": "0-9-9z5383466",
     "new_channel_id": "ZeeKannada.in@HD",
@@ -392,7 +294,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.843Z",
+    "timestamp": "2026-12-01T08:33:30.984Z",
     "xml_display_name": "Zee Cinema HD",
     "old_channel_id": "0-9-zeecinemahd",
     "new_channel_id": "ZeeCinema.in@APAC",
@@ -441,7 +343,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.855Z",
+    "timestamp": "2026-12-01T08:33:30.994Z",
     "xml_display_name": "Zee Cinema",
     "old_channel_id": "0-9-zeecinema",
     "new_channel_id": "ZeeCinema.in@APAC",
@@ -490,7 +392,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.888Z",
+    "timestamp": "2026-12-01T08:33:31.006Z",
     "xml_display_name": "Zee Cine Classic",
     "old_channel_id": "0-9-9z51072553",
     "new_channel_id": "ZeeCineClassic.in@SD",
@@ -539,7 +441,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.899Z",
+    "timestamp": "2026-12-01T08:33:31.047Z",
     "xml_display_name": "Zee Business",
     "old_channel_id": "0-9-zeebusiness",
     "new_channel_id": "ZeeBusiness.in@SD",
@@ -588,12 +490,12 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.912Z",
+    "timestamp": "2026-12-01T08:33:31.057Z",
     "xml_display_name": "Zee Bangla HD",
     "old_channel_id": "0-9-zeebangla",
     "new_channel_id": "ZeeBangla.in@HD",
     "confidence": 0.99,
-    "method": "strict-weighted",
+    "method": "exact-display-name",
     "evaluated": {
       "xmlMeta": {
         "rawName": "Zee Bangla HD",
@@ -637,12 +539,12 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.922Z",
+    "timestamp": "2026-12-01T08:33:31.067Z",
     "xml_display_name": "Zee Bangla",
     "old_channel_id": "0-9-9z5383484",
-    "new_channel_id": "ZeeBangla.in@SD",
+    "new_channel_id": "ZeeBangla.in@HD",
     "confidence": 0.966,
-    "method": "strict-weighted",
+    "method": "exact-display-name",
     "evaluated": {
       "xmlMeta": {
         "rawName": "Zee Bangla",
@@ -660,18 +562,18 @@
         }
       },
       "chosenMeta": {
-        "rawName": "Zee Bangla (1080p)",
+        "rawName": "Zee Bangla HD (720p)",
         "brand": "zee",
         "language": "bn",
         "genre": "general",
         "family": "bangla",
         "region": "in",
-        "quality": "sd",
+        "quality": "hd",
         "parsedId": {
-          "raw": "ZeeBangla.in@SD",
+          "raw": "ZeeBangla.in@HD",
           "baseId": "ZeeBangla",
           "region": "in",
-          "quality": "sd"
+          "quality": "hd"
         }
       },
       "scoreBreakdown": {
@@ -686,7 +588,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.935Z",
+    "timestamp": "2026-12-01T08:33:31.079Z",
     "xml_display_name": "WION",
     "old_channel_id": "0-9-wion",
     "new_channel_id": "WION.in@SD",
@@ -735,7 +637,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.947Z",
+    "timestamp": "2026-12-01T08:33:31.091Z",
     "xml_display_name": "TV9 Telugu",
     "old_channel_id": "0-9-258",
     "new_channel_id": "TV9Telugu.in@SD",
@@ -784,7 +686,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.959Z",
+    "timestamp": "2026-12-01T08:33:31.103Z",
     "xml_display_name": "TV9 Marathi",
     "old_channel_id": "0-9-257",
     "new_channel_id": "TV9Marathi.in@SD",
@@ -833,7 +735,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.971Z",
+    "timestamp": "2026-12-01T08:33:31.115Z",
     "xml_display_name": "TV9 Kannada",
     "old_channel_id": "0-9-259",
     "new_channel_id": "TV9Kannada.in@SD",
@@ -882,7 +784,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.983Z",
+    "timestamp": "2026-12-01T08:33:31.128Z",
     "xml_display_name": "TV9 Gujarati",
     "old_channel_id": "0-9-260",
     "new_channel_id": "TV9Gujarati.in@SD",
@@ -931,7 +833,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:52.995Z",
+    "timestamp": "2026-12-01T08:33:31.140Z",
     "xml_display_name": "TV9 Bharatvarsh",
     "old_channel_id": "0-9-251",
     "new_channel_id": "TV9Bharatvarsh.in@SD",
@@ -980,7 +882,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:53.007Z",
+    "timestamp": "2026-12-01T08:33:31.152Z",
     "xml_display_name": "TV9 Bangla",
     "old_channel_id": "0-9-378",
     "new_channel_id": "TV9Bangla.in@SD",
@@ -1029,7 +931,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:53.019Z",
+    "timestamp": "2026-12-01T08:33:31.163Z",
     "xml_display_name": "NDTV Marathi",
     "old_channel_id": "0-9-9z5942785",
     "new_channel_id": "NDTVMarathi.in@SD",
@@ -1078,7 +980,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:53.073Z",
+    "timestamp": "2026-12-01T08:33:31.177Z",
     "xml_display_name": "Anmol Cinema 2",
     "old_channel_id": "0-9-bigganga",
     "new_channel_id": "AnmolCinema2.in@SD",
@@ -1127,7 +1029,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:53.084Z",
+    "timestamp": "2026-12-01T08:33:31.222Z",
     "xml_display_name": "Anmol Cinema",
     "old_channel_id": "0-9-zeeanmolcinema",
     "new_channel_id": "AnmolCinema.in@SD",
@@ -1176,7 +1078,7 @@
     }
   },
   {
-    "timestamp": "2026-11-30T18:06:53.095Z",
+    "timestamp": "2026-12-01T08:33:31.233Z",
     "xml_display_name": "Aaj Tak",
     "old_channel_id": "0-9-aajtak",
     "new_channel_id": "AajTak.in@SD",
