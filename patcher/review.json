@@ -1,6 +1,6 @@
 [
   {
-    "timestamp": "2026-12-06T15:08:04.091Z",
+    "timestamp": "2026-12-06T23:56:28.907Z",
     "xml_display_name": "Zing USA",
     "old_channel_id": "0-9-channel_1643519345",
     "reason": "Hard rules blocked all candidates",
@@ -21,7 +21,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.092Z",
+    "timestamp": "2026-12-06T23:56:28.909Z",
     "xml_display_name": "Zing",
     "old_channel_id": "0-9-zing",
     "reason": "Score below strict threshold",
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.092Z",
+    "timestamp": "2026-12-06T23:56:28.909Z",
     "xml_display_name": "Zee Zonke",
     "old_channel_id": "0-9-9z51102253",
     "reason": "Hard rules blocked all candidates",
@@ -91,7 +91,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.093Z",
+    "timestamp": "2026-12-06T23:56:28.910Z",
     "xml_display_name": "Zee Zest HD",
     "old_channel_id": "0-9-348",
     "reason": "Hard rules blocked all candidates",
@@ -112,7 +112,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.094Z",
+    "timestamp": "2026-12-06T23:56:28.910Z",
     "xml_display_name": "Zee Yuva",
     "old_channel_id": "0-9-zeeyuva",
     "reason": "Score below strict threshold",
@@ -187,7 +187,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.094Z",
+    "timestamp": "2026-12-06T23:56:28.911Z",
     "xml_display_name": "Zee TV USA",
     "old_channel_id": "0-9-channel_1586895760",
     "reason": "Hard rules blocked all candidates",
@@ -208,7 +208,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.095Z",
+    "timestamp": "2026-12-06T23:56:28.911Z",
     "xml_display_name": "Zee TV ME",
     "old_channel_id": "0-9-tvme",
     "reason": "Hard rules blocked all candidates",
@@ -229,7 +229,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.095Z",
+    "timestamp": "2026-12-06T23:56:28.912Z",
     "xml_display_name": "Zee TV HD USA",
     "old_channel_id": "0-9-channel_341994370",
     "reason": "Hard rules blocked all candidates",
@@ -250,7 +250,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.096Z",
+    "timestamp": "2026-12-06T23:56:28.912Z",
     "xml_display_name": "Zee TV HD UK",
     "old_channel_id": "0-9-zeetvuk",
     "reason": "Hard rules blocked all candidates",
@@ -271,7 +271,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.096Z",
+    "timestamp": "2026-12-06T23:56:28.912Z",
     "xml_display_name": "Zee TV HD Canada",
     "old_channel_id": "0-9-channel_1017420475",
     "reason": "Hard rules blocked all candidates",
@@ -292,7 +292,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.096Z",
+    "timestamp": "2026-12-06T23:56:28.912Z",
     "xml_display_name": "Zee TV HD",
     "old_channel_id": "0-9-zeetvhd",
     "reason": "Hard rules blocked all candidates",
@@ -313,7 +313,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.096Z",
+    "timestamp": "2026-12-06T23:56:28.912Z",
     "xml_display_name": "Zee TV DE",
     "old_channel_id": "0-9-9z5898964",
     "reason": "Hard rules blocked all candidates",
@@ -334,7 +334,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.096Z",
+    "timestamp": "2026-12-06T23:56:28.913Z",
     "xml_display_name": "Zee TV APAC HD",
     "old_channel_id": "0-9-zeetvapac",
     "reason": "Hard rules blocked all candidates",
@@ -355,7 +355,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.096Z",
+    "timestamp": "2026-12-06T23:56:28.913Z",
     "xml_display_name": "Zee TV",
     "old_channel_id": "0-9-169",
     "reason": "Hard rules blocked all candidates",
@@ -376,7 +376,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.096Z",
+    "timestamp": "2026-12-06T23:56:28.913Z",
     "xml_display_name": "Zee TV",
     "old_channel_id": "0-9-zeetv",
     "reason": "Hard rules blocked all candidates",
@@ -397,7 +397,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.096Z",
+    "timestamp": "2026-12-06T23:56:28.913Z",
     "xml_display_name": "Zee Thirai HD",
     "old_channel_id": "0-9-224",
     "reason": "Hard rules blocked all candidates",
@@ -418,7 +418,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.121Z",
+    "timestamp": "2026-12-06T23:56:28.939Z",
     "xml_display_name": "Zee Tamil HD APAC",
     "old_channel_id": "0-9-360",
     "reason": "Hard rules blocked all candidates",
@@ -439,7 +439,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.122Z",
+    "timestamp": "2026-12-06T23:56:28.940Z",
     "xml_display_name": "Zee Tamil HD",
     "old_channel_id": "0-9-zeetamil",
     "reason": "Score below strict threshold",
@@ -592,7 +592,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.122Z",
+    "timestamp": "2026-12-06T23:56:28.940Z",
     "xml_display_name": "Zee Tamil",
     "old_channel_id": "0-9-9z5383487",
     "reason": "Score below strict threshold",
@@ -745,7 +745,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.122Z",
+    "timestamp": "2026-12-06T23:56:28.940Z",
     "xml_display_name": "Zee Talkies HD",
     "old_channel_id": "0-9-zeetalkies",
     "reason": "Hard rules blocked all candidates",
@@ -766,7 +766,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.122Z",
+    "timestamp": "2026-12-06T23:56:28.940Z",
     "xml_display_name": "Zee Talkies",
     "old_channel_id": "0-9-9z5383489",
     "reason": "Hard rules blocked all candidates",
@@ -787,7 +787,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.122Z",
+    "timestamp": "2026-12-06T23:56:28.940Z",
     "xml_display_name": "Zee South Flix",
     "old_channel_id": "0-9-9z51072894",
     "reason": "Hard rules blocked all candidates",
@@ -808,7 +808,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.122Z",
+    "timestamp": "2026-12-06T23:56:28.940Z",
     "xml_display_name": "Zee Sarthak",
     "old_channel_id": "0-9-sarthaktv",
     "reason": "Hard rules blocked all candidates",
@@ -829,7 +829,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.122Z",
+    "timestamp": "2026-12-06T23:56:28.940Z",
     "xml_display_name": "Zee Rajasthan News",
     "old_channel_id": "0-9-zeerajasthannews",
     "reason": "Hard rules blocked all candidates",
@@ -850,7 +850,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.122Z",
+    "timestamp": "2026-12-06T23:56:28.940Z",
     "xml_display_name": "Zee Punjabi HD UK",
     "old_channel_id": "0-9-9z5950417",
     "reason": "Score below strict threshold",
@@ -899,7 +899,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.123Z",
+    "timestamp": "2026-12-06T23:56:28.941Z",
     "xml_display_name": "Zee Punjabi",
     "old_channel_id": "0-9-215",
     "reason": "Score below strict threshold",
@@ -1052,7 +1052,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.123Z",
+    "timestamp": "2026-12-06T23:56:28.941Z",
     "xml_display_name": "Zee Punjab Haryana Himachal Pradesh",
     "old_channel_id": "0-9-zeepunjabharyanahima",
     "reason": "Hard rules blocked all candidates",
@@ -1073,7 +1073,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.123Z",
+    "timestamp": "2026-12-06T23:56:28.941Z",
     "xml_display_name": "Zee Prematho",
     "old_channel_id": "0-9-9z51095523",
     "reason": "Hard rules blocked all candidates",
@@ -1094,7 +1094,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.123Z",
+    "timestamp": "2026-12-06T23:56:28.941Z",
     "xml_display_name": "Zee Power HD",
     "old_channel_id": "0-9-241",
     "reason": "Hard rules blocked all candidates",
@@ -1115,7 +1115,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.123Z",
+    "timestamp": "2026-12-06T23:56:28.941Z",
     "xml_display_name": "Zee One German",
     "old_channel_id": "0-9-161",
     "reason": "Hard rules blocked all candidates",
@@ -1136,7 +1136,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.123Z",
+    "timestamp": "2026-12-06T23:56:28.941Z",
     "xml_display_name": "Zee One French",
     "old_channel_id": "0-9-9z5829362",
     "reason": "Hard rules blocked all candidates",
@@ -1157,7 +1157,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.123Z",
+    "timestamp": "2026-12-06T23:56:28.941Z",
     "xml_display_name": "Zee One",
     "old_channel_id": "0-9-9z51105416",
     "reason": "Hard rules blocked all candidates",
@@ -1178,7 +1178,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.123Z",
+    "timestamp": "2026-12-06T23:56:28.941Z",
     "xml_display_name": "Zee One",
     "old_channel_id": "0-9-9z5825786",
     "reason": "Hard rules blocked all candidates",
@@ -1199,7 +1199,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.123Z",
+    "timestamp": "2026-12-06T23:56:28.941Z",
     "xml_display_name": "Zee News Uttar Pradesh Uttrakhand",
     "old_channel_id": "0-9-channel_265145625",
     "reason": "Hard rules blocked all candidates",
@@ -1220,7 +1220,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.123Z",
+    "timestamp": "2026-12-06T23:56:28.942Z",
     "xml_display_name": "Zee News Telugu",
     "old_channel_id": "0-9-9z583538",
     "reason": "Score below strict threshold",
@@ -1321,7 +1321,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.124Z",
+    "timestamp": "2026-12-06T23:56:28.942Z",
     "xml_display_name": "Zee News Kannada",
     "old_channel_id": "0-9-9z583537",
     "reason": "Score below strict threshold",
@@ -1448,7 +1448,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.124Z",
+    "timestamp": "2026-12-06T23:56:28.942Z",
     "xml_display_name": "Zee News",
     "old_channel_id": "0-9-zeenews",
     "reason": "Hard rules blocked all candidates",
@@ -1469,7 +1469,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.124Z",
+    "timestamp": "2026-12-06T23:56:28.942Z",
     "xml_display_name": "Zee Marathi USA",
     "old_channel_id": "0-9-channel_926372368",
     "reason": "Hard rules blocked all candidates",
@@ -1490,7 +1490,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.154Z",
+    "timestamp": "2026-12-06T23:56:28.973Z",
     "xml_display_name": "Zee Madhya Pradesh Chhattisgarh",
     "old_channel_id": "0-9-zeemadhyapradeshchat",
     "reason": "Hard rules blocked all candidates",
@@ -1511,7 +1511,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.154Z",
+    "timestamp": "2026-12-06T23:56:28.973Z",
     "xml_display_name": "Zee Keralam HD",
     "old_channel_id": "0-9-129",
     "reason": "Score below strict threshold",
@@ -1586,7 +1586,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.184Z",
+    "timestamp": "2026-12-06T23:56:29.004Z",
     "xml_display_name": "Zee Horror Nights",
     "old_channel_id": "0-9-9z51072893",
     "reason": "Hard rules blocked all candidates",
@@ -1607,7 +1607,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.184Z",
+    "timestamp": "2026-12-06T23:56:29.004Z",
     "xml_display_name": "Zee Dunia",
     "old_channel_id": "0-9-9z51105633",
     "reason": "Hard rules blocked all candidates",
@@ -1628,7 +1628,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.184Z",
+    "timestamp": "2026-12-06T23:56:29.004Z",
     "xml_display_name": "Zee Dil Se",
     "old_channel_id": "0-9-9z51072892",
     "reason": "Hard rules blocked all candidates",
@@ -1649,7 +1649,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.184Z",
+    "timestamp": "2026-12-06T23:56:29.004Z",
     "xml_display_name": "Zee Delhi NCR Haryana",
     "old_channel_id": "0-9-zeekalinganews",
     "reason": "Hard rules blocked all candidates",
@@ -1670,7 +1670,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.184Z",
+    "timestamp": "2026-12-06T23:56:29.004Z",
     "xml_display_name": "Zee Comedy Nation",
     "old_channel_id": "0-9-9z51072556",
     "reason": "Hard rules blocked all candidates",
@@ -1691,7 +1691,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.184Z",
+    "timestamp": "2026-12-06T23:56:29.004Z",
     "xml_display_name": "Zee Classic",
     "old_channel_id": "0-9-176",
     "reason": "Score below strict threshold",
@@ -1766,7 +1766,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.184Z",
+    "timestamp": "2026-12-06T23:56:29.005Z",
     "xml_display_name": "Zee Cinemalu HD",
     "old_channel_id": "0-9-zeecinemalu",
     "reason": "Hard rules blocked all candidates",
@@ -1787,7 +1787,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.184Z",
+    "timestamp": "2026-12-06T23:56:29.005Z",
     "xml_display_name": "Zee Cinemalu",
     "old_channel_id": "0-9-9z5383488",
     "reason": "Hard rules blocked all candidates",
@@ -1808,7 +1808,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.184Z",
+    "timestamp": "2026-12-06T23:56:29.005Z",
     "xml_display_name": "Zee Cinema USA",
     "old_channel_id": "0-9-179",
     "reason": "Hard rules blocked all candidates",
@@ -1829,7 +1829,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.184Z",
+    "timestamp": "2026-12-06T23:56:29.005Z",
     "xml_display_name": "Zee Cinema UK",
     "old_channel_id": "0-9-zeecinemauk",
     "reason": "Hard rules blocked all candidates",
@@ -1850,7 +1850,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.185Z",
+    "timestamp": "2026-12-06T23:56:29.005Z",
     "xml_display_name": "Zee Cinema ME",
     "old_channel_id": "0-9-zeecinemaintl",
     "reason": "Hard rules blocked all candidates",
@@ -1871,7 +1871,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.269Z",
+    "timestamp": "2026-12-06T23:56:29.090Z",
     "xml_display_name": "Zee Bollywood",
     "old_channel_id": "0-9-zeeclassic",
     "reason": "Score below strict threshold",
@@ -2024,7 +2024,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.269Z",
+    "timestamp": "2026-12-06T23:56:29.090Z",
     "xml_display_name": "Zee Biskope",
     "old_channel_id": "0-9-216",
     "reason": "Hard rules blocked all candidates",
@@ -2045,7 +2045,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.270Z",
+    "timestamp": "2026-12-06T23:56:29.090Z",
     "xml_display_name": "Zee Bioskop",
     "old_channel_id": "0-9-zeebioskop",
     "reason": "Hard rules blocked all candidates",
@@ -2066,7 +2066,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.270Z",
+    "timestamp": "2026-12-06T23:56:29.090Z",
     "xml_display_name": "Zee Bihar Jharkhand",
     "old_channel_id": "0-9-zeebiharjharkhand",
     "reason": "Hard rules blocked all candidates",
@@ -2087,7 +2087,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.271Z",
+    "timestamp": "2026-12-06T23:56:29.091Z",
     "xml_display_name": "Zee Bharat",
     "old_channel_id": "0-9-zeehindustan",
     "reason": "Score below strict threshold",
@@ -2240,7 +2240,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.271Z",
+    "timestamp": "2026-12-06T23:56:29.092Z",
     "xml_display_name": "Zee Bangla Sonar",
     "old_channel_id": "0-9-zeebanglacinema",
     "reason": "Hard rules blocked all candidates",
@@ -2261,7 +2261,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.271Z",
+    "timestamp": "2026-12-06T23:56:29.092Z",
     "xml_display_name": "Zee Bangla International",
     "old_channel_id": "0-9-366",
     "reason": "Hard rules blocked all candidates",
@@ -2282,7 +2282,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.301Z",
+    "timestamp": "2026-12-06T23:56:29.122Z",
     "xml_display_name": "Zee Athiradi",
     "old_channel_id": "0-9-9z51095521",
     "reason": "Hard rules blocked all candidates",
@@ -2303,7 +2303,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.301Z",
+    "timestamp": "2026-12-06T23:56:29.122Z",
     "xml_display_name": "Zee Alwan HD",
     "old_channel_id": "0-9-9z5817234",
     "reason": "Hard rules blocked all candidates",
@@ -2324,7 +2324,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.301Z",
+    "timestamp": "2026-12-06T23:56:29.123Z",
     "xml_display_name": "Zee Alwan",
     "old_channel_id": "0-9-zeealwan",
     "reason": "Hard rules blocked all candidates",
@@ -2345,7 +2345,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.301Z",
+    "timestamp": "2026-12-06T23:56:29.123Z",
     "xml_display_name": "Zee Aflam HD",
     "old_channel_id": "0-9-9z5817235",
     "reason": "Hard rules blocked all candidates",
@@ -2366,7 +2366,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.301Z",
+    "timestamp": "2026-12-06T23:56:29.123Z",
     "xml_display_name": "Zee Aflam",
     "old_channel_id": "0-9-zeeaflam",
     "reason": "Hard rules blocked all candidates",
@@ -2387,7 +2387,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.301Z",
+    "timestamp": "2026-12-06T23:56:29.123Z",
     "xml_display_name": "Zee Action",
     "old_channel_id": "0-9-zeeaction",
     "reason": "Hard rules blocked all candidates",
@@ -2408,7 +2408,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.301Z",
+    "timestamp": "2026-12-06T23:56:29.123Z",
     "xml_display_name": "Zee 24 Taas",
     "old_channel_id": "0-9-zee24taas",
     "reason": "Hard rules blocked all candidates",
@@ -2429,7 +2429,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.301Z",
+    "timestamp": "2026-12-06T23:56:29.123Z",
     "xml_display_name": "Zee 24 Kalak",
     "old_channel_id": "0-9-zee24kalak",
     "reason": "Hard rules blocked all candidates",
@@ -2450,7 +2450,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.301Z",
+    "timestamp": "2026-12-06T23:56:29.123Z",
     "xml_display_name": "Zee 24 Ghanta",
     "old_channel_id": "0-9-24ghantatv",
     "reason": "Hard rules blocked all candidates",
@@ -2471,7 +2471,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.419Z",
+    "timestamp": "2026-12-06T23:56:29.247Z",
     "xml_display_name": "Tiny Pop",
     "old_channel_id": "0-9-9z5910526",
     "reason": "Hard rules blocked all candidates",
@@ -2492,7 +2492,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.419Z",
+    "timestamp": "2026-12-06T23:56:29.247Z",
     "xml_display_name": "Suvarna News",
     "old_channel_id": "0-9-201",
     "reason": "Hard rules blocked all candidates",
@@ -2513,7 +2513,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.420Z",
+    "timestamp": "2026-12-06T23:56:29.247Z",
     "xml_display_name": "Somnath Temple",
     "old_channel_id": "0-9-9z5938348",
     "reason": "Hard rules blocked all candidates",
@@ -2534,7 +2534,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.420Z",
+    "timestamp": "2026-12-06T23:56:29.247Z",
     "xml_display_name": "Shree Naga Sai  Temple - Coimbatore",
     "old_channel_id": "0-9-9z5946519",
     "reason": "Hard rules blocked all candidates",
@@ -2555,7 +2555,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.420Z",
+    "timestamp": "2026-12-06T23:56:29.247Z",
     "xml_display_name": "Salaam TV",
     "old_channel_id": "0-9-zeesalaam",
     "reason": "Hard rules blocked all candidates",
@@ -2576,7 +2576,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.420Z",
+    "timestamp": "2026-12-06T23:56:29.247Z",
     "xml_display_name": "Sai Baba, Shirdi",
     "old_channel_id": "0-9-9z5938343",
     "reason": "Hard rules blocked all candidates",
@@ -2597,7 +2597,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.420Z",
+    "timestamp": "2026-12-06T23:56:29.247Z",
     "xml_display_name": "POP UP",
     "old_channel_id": "0-9-9z5910527",
     "reason": "Hard rules blocked all candidates",
@@ -2618,7 +2618,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.420Z",
+    "timestamp": "2026-12-06T23:56:29.247Z",
     "xml_display_name": "POP",
     "old_channel_id": "0-9-9z5910525",
     "reason": "Hard rules blocked all candidates",
@@ -2639,7 +2639,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.420Z",
+    "timestamp": "2026-12-06T23:56:29.247Z",
     "xml_display_name": "Polimer News",
     "old_channel_id": "0-9-203",
     "reason": "Hard rules blocked all candidates",
@@ -2660,7 +2660,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.420Z",
+    "timestamp": "2026-12-06T23:56:29.247Z",
     "xml_display_name": "Patna Sahib",
     "old_channel_id": "0-9-9z5946518",
     "reason": "Hard rules blocked all candidates",
@@ -2681,7 +2681,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.420Z",
+    "timestamp": "2026-12-06T23:56:29.247Z",
     "xml_display_name": "News 9",
     "old_channel_id": "0-9-261",
     "reason": "Score below strict threshold",
@@ -2834,7 +2834,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.420Z",
+    "timestamp": "2026-12-06T23:56:29.248Z",
     "xml_display_name": "NDTV Profit",
     "old_channel_id": "0-9-9z5942784",
     "reason": "Hard rules blocked all candidates",
@@ -2855,7 +2855,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.435Z",
+    "timestamp": "2026-12-06T23:56:29.263Z",
     "xml_display_name": "NDTV India",
     "old_channel_id": "0-9-9z5942783",
     "reason": "Hard rules blocked all candidates",
@@ -2876,7 +2876,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.435Z",
+    "timestamp": "2026-12-06T23:56:29.263Z",
     "xml_display_name": "NDTV",
     "old_channel_id": "0-9-9z5942782",
     "reason": "Hard rules blocked all candidates",
@@ -2897,7 +2897,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.435Z",
+    "timestamp": "2026-12-06T23:56:29.264Z",
     "xml_display_name": "Mahavir Mandir Patna",
     "old_channel_id": "0-9-9z5938351",
     "reason": "Hard rules blocked all candidates",
@@ -2918,7 +2918,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.436Z",
+    "timestamp": "2026-12-06T23:56:29.264Z",
     "xml_display_name": "Ma Naina Devi",
     "old_channel_id": "0-9-9z5938347",
     "reason": "Hard rules blocked all candidates",
@@ -2939,7 +2939,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.436Z",
+    "timestamp": "2026-12-06T23:56:29.264Z",
     "xml_display_name": "Kashi Vishwanath",
     "old_channel_id": "0-9-9z5938349",
     "reason": "Hard rules blocked all candidates",
@@ -2960,7 +2960,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.436Z",
+    "timestamp": "2026-12-06T23:56:29.264Z",
     "xml_display_name": "Iskcon Vrindavan",
     "old_channel_id": "0-9-9z5938346",
     "reason": "Hard rules blocked all candidates",
@@ -2981,7 +2981,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.443Z",
+    "timestamp": "2026-12-06T23:56:29.272Z",
     "xml_display_name": "India Today",
     "old_channel_id": "0-9-indiatoday",
     "reason": "Score below strict threshold",
@@ -3134,7 +3134,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.443Z",
+    "timestamp": "2026-12-06T23:56:29.272Z",
     "xml_display_name": "Great! Mystery",
     "old_channel_id": "0-9-9z5910523",
     "reason": "Hard rules blocked all candidates",
@@ -3155,7 +3155,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.443Z",
+    "timestamp": "2026-12-06T23:56:29.272Z",
     "xml_display_name": "Great! Movies",
     "old_channel_id": "0-9-9z5910243",
     "reason": "Hard rules blocked all candidates",
@@ -3176,7 +3176,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.443Z",
+    "timestamp": "2026-12-06T23:56:29.273Z",
     "xml_display_name": "Great! Christmas",
     "old_channel_id": "0-9-9z5910524",
     "reason": "Hard rules blocked all candidates",
@@ -3197,7 +3197,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.443Z",
+    "timestamp": "2026-12-06T23:56:29.273Z",
     "xml_display_name": "Good News Today",
     "old_channel_id": "0-9-255",
     "reason": "Hard rules blocked all candidates",
@@ -3218,7 +3218,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.444Z",
+    "timestamp": "2026-12-06T23:56:29.273Z",
     "xml_display_name": "Dagdusheth Halwai Ganpati Mandir",
     "old_channel_id": "0-9-9z5938345",
     "reason": "Hard rules blocked all candidates",
@@ -3239,7 +3239,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.444Z",
+    "timestamp": "2026-12-06T23:56:29.273Z",
     "xml_display_name": "Big Magic",
     "old_channel_id": "0-9-bigmagic_1786965389",
     "reason": "Hard rules blocked all candidates",
@@ -3260,7 +3260,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.444Z",
+    "timestamp": "2026-12-06T23:56:29.273Z",
     "xml_display_name": "Asianet News",
     "old_channel_id": "0-9-200",
     "reason": "Hard rules blocked all candidates",
@@ -3281,7 +3281,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.444Z",
+    "timestamp": "2026-12-06T23:56:29.273Z",
     "xml_display_name": "Anmol TV",
     "old_channel_id": "0-9-zeeanmol",
     "reason": "Hard rules blocked all candidates",
@@ -3302,7 +3302,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.528Z",
+    "timestamp": "2026-12-06T23:56:29.343Z",
     "xml_display_name": "&amp;xplorHD",
     "old_channel_id": "0-9-209",
     "reason": "Hard rules blocked all candidates",
@@ -3323,7 +3323,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.528Z",
+    "timestamp": "2026-12-06T23:56:29.343Z",
     "xml_display_name": "&amp;TV HD USA",
     "old_channel_id": "0-9-channel_1510237423",
     "reason": "Hard rules blocked all candidates",
@@ -3344,7 +3344,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.528Z",
+    "timestamp": "2026-12-06T23:56:29.343Z",
     "xml_display_name": "&amp;TV HD",
     "old_channel_id": "0-9-tvhd_0",
     "reason": "Score below strict threshold",
@@ -3497,7 +3497,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.528Z",
+    "timestamp": "2026-12-06T23:56:29.343Z",
     "xml_display_name": "&amp;TV HD",
     "old_channel_id": "0-9-channel_122044711",
     "reason": "Score below strict threshold",
@@ -3650,7 +3650,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-06T15:08:04.528Z",
+    "timestamp": "2026-12-06T23:56:29.344Z",
     "xml_display_name": "&amp;Pictures HD",
     "old_channel_id": "0-9-tvpictureshd",
     "reason": "Hard rules blocked all candidates",
@@ -3671,7 +3671,7 @@
     }
   },
   {
-    "timestamp": "2026-12-06T15:08:04.528Z",
+    "timestamp": "2026-12-06T23:56:29.344Z",
     "xml_display_name": "&amp;Pictures",
     "old_channel_id": "0-9-pictures",
     "reason": "Hard rules blocked all candidates",
