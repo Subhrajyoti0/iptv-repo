@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:11:29.267Z",
+  "generated_at": "2026-12-20T11:30:10.875Z",
   "mode": "gwapi-start-end",
   "start": 0,
   "end": 5,
@@ -910373,7 +910373,3841 @@
           "hi"
         ]
       },
-      "epg": []
+      "epg": [
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaFillers1911605dbabfa8597594fb9ad7f1dfd9e1eedee",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Fillers",
+          "title": "Fillers",
+          "tags": [
+            "Intermission",
+            "Break",
+            "Promo",
+            "Repeat",
+            "Recap",
+            "Teaser",
+            "Rerun",
+            "Montage",
+            "Advertisement",
+            "Transition Filler"
+          ],
+          "duration": 12,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220004800",
+          "description": "Catch nonstop entertainment with back-to-back promos, music, and fun fillers from your favorite movies and shows. Perfect for binge-watching and keeping the excitement alive!",
+          "start_time": "2026-12-19T19:18:00Z",
+          "end_time": "2026-12-19T19:30:00Z",
+          "list_image": "AnmolCinemaFillers1911605dbabfa8597594fb9ad7f1dfd9e1eedee.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping45992519b4e1b1d57e4af9814d733bf6d3701c",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220010000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-19T19:30:00Z",
+          "end_time": "2026-12-19T20:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping45992519b4e1b1d57e4af9814d733bf6d3701c.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaRajaKoRaniSePyarHoGaya1021887f057384cdae143bb9b81488b83c8df4b",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Raja Ko Rani Se Pyar Ho Gaya",
+          "title": "Raja Ko Rani Se Pyar Ho Gaya",
+          "tags": [
+            "Romantic comedy",
+            "fantasy",
+            "fairy tale",
+            "Mumbai",
+            "love story",
+            "mermaid",
+            "self-discovery",
+            "Arvind Swamy",
+            "Manisha KoiralaArvind Swamy",
+            "Manisha Koirala",
+            "Dilip Dhawan",
+            "Dina Pathak",
+            "Mohan"
+          ],
+          "duration": 142,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220020000",
+          "description": "Mohit, a villager, sees Manisha, a city girl, at the village fair and begins to believe that she is the queen of his dreams. He follows her to the city but is unable to express his love.",
+          "start_time": "2026-12-19T20:30:00Z",
+          "end_time": "2026-12-19T22:52:00Z",
+          "list_image": "AnmolCinemaRajaKoRaniSePyarHoGaya1021887f057384cdae143bb9b81488b83c8df4b.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaRamayan79353015cfc68b3e9a4737825843e8a0a210a9",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Ramayan",
+          "title": "Ramayan",
+          "tags": [
+            "Mythology",
+            "hindu epic",
+            "lord rama",
+            "sita",
+            "ravana",
+            "lakshmana",
+            "hanuman",
+            "ayodhya",
+            "ramayana",
+            "devotion",
+            "dharma",
+            "exile",
+            "battle of lanka",
+            "indian television",
+            "epic drama",
+            "spiritual journey",
+            "family values",
+            "divine powers",
+            "ancient india",
+            "mythology series Mythological"
+          ],
+          "duration": 38,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220042200",
+          "description": "Prince Rama faces exile, rescues Sita from Ravana, and returns to Ayodhya. His journey proves that love, courage, and duty are the greatest strengths of a true king.",
+          "start_time": "2026-12-19T22:52:00Z",
+          "end_time": "2026-12-19T23:30:00Z",
+          "list_image": "AnmolCinemaRamayan79353015cfc68b3e9a4737825843e8a0a210a9.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping45992537e94a086e5c478787482b25f5635a7c",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220050000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-19T23:30:00Z",
+          "end_time": "2026-12-20T00:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping45992537e94a086e5c478787482b25f5635a7c.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping4599251bf879b8394640d8b2e989518061f81e",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220060000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-20T00:30:00Z",
+          "end_time": "2026-12-20T01:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping4599251bf879b8394640d8b2e989518061f81e.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaKahoNaaPyaarHai992921053e0efefb9640699fd3a89656b49839",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Kaho Naa... Pyaar Hai",
+          "title": "Kaho Naa... Pyaar Hai",
+          "tags": [
+            "Grief",
+            "Loss Of A Loved One",
+            "Love",
+            "Mysterious Death",
+            "New Zealand",
+            "Lookalike",
+            "Revenge",
+            "Investigation",
+            "Killer",
+            "Bollywood Musical",
+            "Action",
+            "Romance",
+            "ThrillerHrithik Roshan",
+            "Ameesha Patel",
+            "Anupam Kher",
+            "Dalip Tahil",
+            "Rakesh Roshan"
+          ],
+          "duration": 184,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220070000",
+          "description": "Sonia and Rohit love each other but Rohit is mysteriously killed. To cope up, Sonia moves to New Zealand, where she meets Rohit's lookalike, Raj, who helps her trace Rohit's killer.",
+          "start_time": "2026-12-20T01:30:00Z",
+          "end_time": "2026-12-20T04:34:00Z",
+          "list_image": "AnmolCinemaKahoNaaPyaarHai992921053e0efefb9640699fd3a89656b49839.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaIKilledBapu152391957c8530c3d9b467086e10fd212bcd98f",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "I Killed Bapu",
+          "title": "I Killed Bapu",
+          "tags": [
+            "Nathuram Godse",
+            "Gandhi",
+            "assassination",
+            "courtroom",
+            "ideology",
+            "controversy",
+            "history",
+            "justice",
+            "trial",
+            "IndiaSameer Deshpande",
+            "Umashankar Goyenka",
+            "Mukesh Kapani",
+            "Sarla A. Saraogi",
+            "Rahul Sharma"
+          ],
+          "duration": 74,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220070500",
+          "description": "The film explores Nathuram Godse's motivations for assassinating Mahatma Gandhi, revealing the complex reasons behind his drastic actions and shedding light on a dark chapter in Indian history.",
+          "start_time": "2026-12-20T01:35:00Z",
+          "end_time": "2026-12-20T02:49:00Z",
+          "list_image": "AnmolCinemaIKilledBapu152391957c8530c3d9b467086e10fd212bcd98f.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaMuqabla661575583991883b2649d6934fcf6b738e11ba",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Muqabla",
+          "title": "Muqabla",
+          "tags": [
+            "Gangsters",
+            "Truce",
+            "Unexpected Friendship",
+            "Rivalry",
+            "Love Triangle",
+            "Loyalty",
+            "Betrayal",
+            "Jealousy",
+            "Sacrifice",
+            "Crime DramaSunil Dutt",
+            "Shatrughan Sinha",
+            "Reena Roy",
+            "Bindiya Goswami",
+            "Raja Desai"
+          ],
+          "duration": 164,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220081900",
+          "description": "Two gangsters Sheru and Vicky change their ways and become friends. Sheru loves Lacho but later he finds out that she loves Vicky. This angers Sheru and he resumes his anger against Vicky.",
+          "start_time": "2026-12-20T02:49:00Z",
+          "end_time": "2026-12-20T05:33:00Z",
+          "list_image": "AnmolCinemaMuqabla661575583991883b2649d6934fcf6b738e11ba.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaAFlyingJatt461142dfb0d5364aa146d0a4f901c0486f00f1",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "A Flying Jatt",
+          "title": "A Flying Jatt",
+          "tags": [
+            "superhero",
+            "reluctant hero",
+            "pollution",
+            "toxic waste",
+            "martial arts",
+            "sikh superhero",
+            "environmentalist",
+            "bollywood",
+            "flying jatt",
+            "action",
+            "comedy",
+            "tiger shroff",
+            "remo dsouzaTiger Shroff",
+            "Jacqueline Fernandez",
+            "Nathan Jones",
+            "Kay Kay Menon",
+            "Amrita Singh",
+            "Shobha Kapoor"
+          ],
+          "duration": 186,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220100400",
+          "description": "Aman discovers superpowers while fighting mercenary Raka. But Raka mutates after toxic exposure and grows stronger. Aman must now use his powers to stop a powerful, dangerous enemy.",
+          "start_time": "2026-12-20T04:34:00Z",
+          "end_time": "2026-12-20T07:40:00Z",
+          "list_image": "AnmolCinemaAFlyingJatt461142dfb0d5364aa146d0a4f901c0486f00f1.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaBadeMiyanChoteMiyan189393764dbb9a3543c4cfe9588f84ba2a5e822",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Bade Miyan Chote Miyan",
+          "title": "Bade Miyan Chote Miyan",
+          "tags": [
+            "actionsoldiers",
+            "maskedvillain",
+            "indianarmy",
+            "clones",
+            "scifiaction",
+            "eidrelease",
+            "actionthriller",
+            "bollywoodAkshay Kumar",
+            "Tiger Shroff",
+            "Prithviraj Sukumaran",
+            "Manushi Chhillar",
+            "Alaya F",
+            "Ronit Roy",
+            "Jackky Bhagnani",
+            "Vashu Bhagnani",
+            "Deepshikha Deshmukh",
+            "Ali Abbas Zafar",
+            "Himanshu Kishan Mehra"
+          ],
+          "duration": 171,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220110300",
+          "description": "Two troubled soldiers join forces for a high-stakes mission to stop a masked villain threatening national security in this intense action-packed military thriller.",
+          "start_time": "2026-12-20T05:33:00Z",
+          "end_time": "2026-12-20T08:24:00Z",
+          "list_image": "AnmolCinemaBadeMiyanChoteMiyan189393764dbb9a3543c4cfe9588f84ba2a5e822.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaSanamTeriKasam6754670acbe18ed44b43dfb3a925878742d8f9",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Sanam Teri Kasam",
+          "title": "Sanam Teri Kasam",
+          "tags": [
+            "unconditional love",
+            "sacrifice",
+            "heartbreak",
+            "destiny",
+            "family rejection",
+            "emotional",
+            "debut performance",
+            "librarian",
+            "ex-convict",
+            "cult classicHarshvardhan Rane",
+            "Deepak Mukut"
+          ],
+          "duration": 198,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220131000",
+          "description": "When Saraswati'S Father Throws Her Out Of The House, Inder Stands With Her Against All Odds And This Brings Them Close To Each Other. However, Destiny Has Its Own Plans.",
+          "start_time": "2026-12-20T07:40:00Z",
+          "end_time": "2026-12-20T10:58:00Z",
+          "list_image": "ZeeAnmolCinemaSanamTeriKasam6754670acbe18ed44b43dfb3a925878742d8f9.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaPhoolBaneAngaray700938868e7dc4e0ee4551aadc2bb9365d2ee9",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Phool Bane Angaray",
+          "title": "Phool Bane Angaray",
+          "tags": [
+            "justice",
+            "murder",
+            "corruption",
+            "politician",
+            "police",
+            "Ranjit Singh",
+            "courage",
+            "sacrifice",
+            "revengeRajinikanth",
+            "Rekha",
+            "Prem Chopra",
+            "Shafi Inamdar",
+            "K.C. Bokadia"
+          ],
+          "duration": 189,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220135400",
+          "description": "Ranjit Singh, a diligent cop, finds evidence that would nail a powerful, corrupt politician for a murder. But when he is also killed, his courageous wife joins the police force to avenge his death.",
+          "start_time": "2026-12-20T08:24:00Z",
+          "end_time": "2026-12-20T11:33:00Z",
+          "list_image": "AnmolCinemaPhoolBaneAngaray700938868e7dc4e0ee4551aadc2bb9365d2ee9.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaK3KaaliKaKarishma120765679b08ac8abdf4c94881e1e54867f0f2d",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "K3 - Kaali Ka Karishma",
+          "title": "K3 - Kaali Ka Karishma",
+          "tags": [
+            "Fear of ghosts",
+            "Possession",
+            "Vengeful ghost",
+            "Sinister past",
+            "Supernatural",
+            "Comedy",
+            "HorrorRaghava Lawrence",
+            "Oviya",
+            "Vedhika",
+            "Nikki Tamboli",
+            "Ri Djavi Alexandra",
+            "Kalanithi Maran",
+            "Raghava Lawrence"
+          ],
+          "duration": 182,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220162800",
+          "description": "Raghava Is A Young Man Who Easily Gets Scared Of Ghosts. When He Stays In A Bungalow With His Family, He Gets Possessed By A Vengeful Spirit Which Sets A Series Of Events In Motion.",
+          "start_time": "2026-12-20T10:58:00Z",
+          "end_time": "2026-12-20T14:00:00Z",
+          "list_image": "AnmolCinemaK3KaaliKaKarishma120765679b08ac8abdf4c94881e1e54867f0f2d.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaDabangg175015045d0014e098e41d9b18195f024aa4ee8",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Dabangg",
+          "title": "Dabangg",
+          "tags": [
+            "corrupt cop",
+            "police inspector",
+            "robin hood",
+            "family rivalry",
+            "revenge",
+            "rural politics",
+            "action hero",
+            "extortion",
+            "stepbrother rivalry",
+            "small townSalman Khan",
+            "Sonakshi Sinha",
+            "Arbaaz Khan",
+            "Sonu Sood",
+            "Dhilin Mehta"
+          ],
+          "duration": 147,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220170300",
+          "description": "Chulbul Pandey is a cop who has his own way of dealing with corruption. His detractor Cheddi Singh manages to create a rift between Chulbul and his step-brother and uses it to his advantage.",
+          "start_time": "2026-12-20T11:33:00Z",
+          "end_time": "2026-12-20T14:00:00Z",
+          "list_image": "ZeeAnmolCinemaDabangg175015045d0014e098e41d9b18195f024aa4ee8.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaNigahen21043698df523465965406c9deb80f6629ee0bd",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Nigahen",
+          "title": "Nigahen",
+          "tags": [
+            "Nigahen",
+            "Fantasy",
+            "Drama",
+            "Sunny Deol",
+            "Sridevi Kapoor",
+            "Anupam Kher",
+            "Gulshan GroverSunny Deol",
+            "Gulshan Grover",
+            "Harmesh Malhotra"
+          ],
+          "duration": 200,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220193000",
+          "description": "A Snake Charmer Is In Search Of A Priceless Diamond Which Will Bestow Him With Immense Power. However, He Discovers That His Only Hope Of Locating The Diamond Is Rajiv And Rajni'S Daughter Neelam.",
+          "start_time": "2026-12-20T14:00:00Z",
+          "end_time": "2026-12-20T17:20:00Z",
+          "list_image": "AnmolCinemaNigahen21043698df523465965406c9deb80f6629ee0bd.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaKhiladiyonKaKhiladi12456983db9229a458e4d57893e374e30edd6e1",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Khiladiyon Ka Khiladi",
+          "title": "Khiladiyon Ka Khiladi",
+          "tags": [
+            "romantic comedy",
+            "mistaken identity",
+            "marriage crisis",
+            "extramarital affair",
+            "small town",
+            "confusion comedy",
+            "politician chase",
+            "fake boyfriend",
+            "family drama",
+            "situational farceRekha",
+            "Akshay Kumar",
+            "Raveena Tandon",
+            "Brian Adams",
+            "Keshu Ramsay"
+          ],
+          "duration": 154,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220220000",
+          "description": "Akshay ends up joining a gang led by a gangster named Maya while searching for his missing brother. To win her confidence, he has to prove his physical prowess and beat his rival in a wrestling match.",
+          "start_time": "2026-12-20T16:30:00Z",
+          "end_time": "2026-12-20T19:04:00Z",
+          "list_image": "AnmolCinemaKhiladiyonKaKhiladi12456983db9229a458e4d57893e374e30edd6e1.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaBindi10062220b36f0aab4b74672ab08264d5e8aa694",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Bindi",
+          "title": "Bindi",
+          "tags": [
+            "Horror",
+            "Possession",
+            "Suicide",
+            "Revenge",
+            "Spirit",
+            "Tomb",
+            "Trauma",
+            "Supernatural",
+            "Vengeance",
+            "FearBharath",
+            "Srushti",
+            "Namitha",
+            "John Max",
+            "Jones"
+          ],
+          "duration": 130,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261220225000",
+          "description": "When a MBBS student fails to acquire a good score, he tries committing suicide. As his blood spills over the tomb, he gets possessed by the spirit.",
+          "start_time": "2026-12-20T17:20:00Z",
+          "end_time": "2026-12-20T19:30:00Z",
+          "list_image": "AnmolCinemaBindi10062220b36f0aab4b74672ab08264d5e8aa694.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaFillers191160599cf9ed353004b8ea9fb0e455da145bb",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Fillers",
+          "title": "Fillers",
+          "tags": [
+            "Intermission",
+            "Break",
+            "Promo",
+            "Repeat",
+            "Recap",
+            "Teaser",
+            "Rerun",
+            "Montage",
+            "Advertisement",
+            "Transition Filler"
+          ],
+          "duration": 26,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221003400",
+          "description": "Catch nonstop entertainment with back-to-back promos, music, and fun fillers from your favorite movies and shows. Perfect for binge-watching and keeping the excitement alive!",
+          "start_time": "2026-12-20T19:04:00Z",
+          "end_time": "2026-12-20T19:30:00Z",
+          "list_image": "AnmolCinemaFillers191160599cf9ed353004b8ea9fb0e455da145bb.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping4599256cbf5d64ed154f0b8e6376de1ba24b93",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221010000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-20T19:30:00Z",
+          "end_time": "2026-12-20T20:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping4599256cbf5d64ed154f0b8e6376de1ba24b93.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaDilHiToHai48590078211e2c7767479aa8938be34361a399",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Dil Hi To Hai",
+          "title": "Dil Hi To Hai",
+          "tags": [
+            "Two Princes",
+            "King",
+            "Common Man",
+            "Strict Father",
+            "Drama",
+            "Romance",
+            "Loyal Friend",
+            "Mumbai",
+            "Falls in LoveJackie Shroff",
+            "Divya Bharati",
+            "Shilpa Shirodkar",
+            "Raza Murad",
+            "Hanif",
+            "Samir"
+          ],
+          "duration": 165,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221020000",
+          "description": "Story of two princes, where one is a responsible king while the other achieves his dream of living a life of a common man.",
+          "start_time": "2026-12-20T20:30:00Z",
+          "end_time": "2026-12-20T23:15:00Z",
+          "list_image": "ZeeAnmolCinemaDilHiToHai48590078211e2c7767479aa8938be34361a399.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaFillers1911605ba0270b9d11d4f53b648e474a844cecd",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Fillers",
+          "title": "Fillers",
+          "tags": [
+            "Intermission",
+            "Break",
+            "Promo",
+            "Repeat",
+            "Recap",
+            "Teaser",
+            "Rerun",
+            "Montage",
+            "Advertisement",
+            "Transition Filler"
+          ],
+          "duration": 24,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221043600",
+          "description": "Catch nonstop entertainment with back-to-back promos, music, and fun fillers from your favorite movies and shows. Perfect for binge-watching and keeping the excitement alive!",
+          "start_time": "2026-12-20T23:06:00Z",
+          "end_time": "2026-12-20T23:30:00Z",
+          "list_image": "AnmolCinemaFillers1911605ba0270b9d11d4f53b648e474a844cecd.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaFillers191160570cb24ac9e4c4f899fd851fc7cd29d16",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Fillers",
+          "title": "Fillers",
+          "tags": [
+            "Intermission",
+            "Break",
+            "Promo",
+            "Repeat",
+            "Recap",
+            "Teaser",
+            "Rerun",
+            "Montage",
+            "Advertisement",
+            "Transition Filler"
+          ],
+          "duration": 15,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221044500",
+          "description": "Catch nonstop entertainment with back-to-back promos, music, and fun fillers from your favorite movies and shows. Perfect for binge-watching and keeping the excitement alive!",
+          "start_time": "2026-12-20T23:15:00Z",
+          "end_time": "2026-12-20T23:30:00Z",
+          "list_image": "AnmolCinemaFillers191160570cb24ac9e4c4f899fd851fc7cd29d16.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping459925b685b77463974a05b24bcc532ff394dc",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221050000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-20T23:30:00Z",
+          "end_time": "2026-12-21T00:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping459925b685b77463974a05b24bcc532ff394dc.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping45992510b09a5efd8b430fa429228f65f5039e",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221060000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-21T00:30:00Z",
+          "end_time": "2026-12-21T01:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping45992510b09a5efd8b430fa429228f65f5039e.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaFillers1911605a1eaf75bda3248f1913d4e6d8c7fe2e5",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Fillers",
+          "title": "Fillers",
+          "tags": [
+            "Intermission",
+            "Break",
+            "Promo",
+            "Repeat",
+            "Recap",
+            "Teaser",
+            "Rerun",
+            "Montage",
+            "Advertisement",
+            "Transition Filler"
+          ],
+          "duration": 3,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221070000",
+          "description": "Catch nonstop entertainment with back-to-back promos, music, and fun fillers from your favorite movies and shows. Perfect for binge-watching and keeping the excitement alive!",
+          "start_time": "2026-12-21T01:30:00Z",
+          "end_time": "2026-12-21T01:33:00Z",
+          "list_image": "AnmolCinemaFillers1911605a1eaf75bda3248f1913d4e6d8c7fe2e5.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaVikramBetal4637782d33c86e4ff64f9a93be0024b135ff02",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Vikram Betal",
+          "title": "Vikram Betal",
+          "tags": [
+            "indian folklore",
+            "talking ghost",
+            "wise king",
+            "moral riddles",
+            "ancient india",
+            "dark jungle",
+            "supernatural quest",
+            "2d animation",
+            "moral dilemmas",
+            "mythological talesDeepika Chikhalia",
+            "Vikram Gokhale",
+            "Anjana Mumtaz",
+            "Firoz A. Nadiadwala"
+          ],
+          "duration": 43,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221070300",
+          "description": "King Vikramaditya goes to get a corpse that is possessed by a ghost named Betal, who loves to test the king's wisdom and sense of justice.",
+          "start_time": "2026-12-21T01:33:00Z",
+          "end_time": "2026-12-21T02:16:00Z",
+          "list_image": "AnmolCinemaVikramBetal4637782d33c86e4ff64f9a93be0024b135ff02.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaPlatform46375750ca19fec93c4502ac8f39126e8345a1",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Platform",
+          "title": "Platform",
+          "tags": [
+            "Platform",
+            "Action",
+            "Drama",
+            "Romance",
+            "Love",
+            "Family Drama",
+            "Emotional",
+            "RelationshipAjay Devgn",
+            "Tisca Chopra",
+            "Priya",
+            "Mukesh Duggal"
+          ],
+          "duration": 184,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221074600",
+          "description": "Vikram is wrongly identified as a killer and gets prison. His brother Rajoo is taken to the roads of crime. When Vikram escapes from prison and tries to take Rajoo out of the gang.",
+          "start_time": "2026-12-21T02:16:00Z",
+          "end_time": "2026-12-21T05:20:00Z",
+          "list_image": "AnmolCinemaPlatform46375750ca19fec93c4502ac8f39126e8345a1.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaSheshnaag4635740d35d7f2d9e845d1bd2ca2d8aa0dfa5d",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Sheshnaag",
+          "title": "Sheshnaag",
+          "tags": [
+            "shape-shifting",
+            "snakes",
+            "priest",
+            "ritual",
+            "immortality",
+            "protection",
+            "human form",
+            "dangerJeetendra",
+            "Rekha",
+            "Rishi Kapoor",
+            "Madhavi",
+            "Syed Ayub",
+            "Deepak Adhiya",
+            "Nalini"
+          ],
+          "duration": 160,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221105000",
+          "description": "A middle-class boy in Ahmedabad, Satyaprem, falls in love with Katha, who's healing from a breakup. Together, they share lives and complete what was left unfinished.",
+          "start_time": "2026-12-21T05:20:00Z",
+          "end_time": "2026-12-21T08:00:00Z",
+          "list_image": "AnmolCinemaSheshnaag4635740d35d7f2d9e845d1bd2ca2d8aa0dfa5d.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaNadiyaKePaar4727452a3a3772ae13482ab5508deb78a7c684",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Nadiya Ke Paar",
+          "title": "Nadiya Ke Paar",
+          "tags": [
+            "Rural romance",
+            "Family drama",
+            "Village life",
+            "Love story",
+            "Cultural richness",
+            "Musical extravaganza",
+            "Heartwarming narrativeInder Thakur",
+            "Leela Mishra",
+            "Sachin Pilgaonkar",
+            "Sadhana Singh",
+            "Tarachand Barjatya"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221133000",
+          "description": "Chandan and Gunja, who hails from a village acroSS the river, fall in love with each other. After her sister dies, Gunja is compelled to marry her brother-in-law who is Chandan's brother.",
+          "start_time": "2026-12-21T08:00:00Z",
+          "end_time": "2026-12-21T11:00:00Z",
+          "list_image": "AnmolCinemaNadiyaKePaar4727452a3a3772ae13482ab5508deb78a7c684.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaSapoot207328976e938b8fcd247faa20fd57b3fca686a",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Sapoot",
+          "title": "Sapoot",
+          "tags": [
+            "Sapoot",
+            "Action",
+            "Drama",
+            "Revenge",
+            "Romance",
+            "Father Son Relationship",
+            "Gangster",
+            "Womanizer",
+            "Brother Brother ConflictAkshay Kumar",
+            "Sunil Shetty",
+            "Karisma Kapoor",
+            "Sonali Bendre",
+            "Satyan Sharma",
+            "Jaidev Thackeray",
+            "Rajan Sharma"
+          ],
+          "duration": 179,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221163000",
+          "description": "Family bonds are tested when circumstances create conflict and misunderstanding, leading loved ones on an emotional journey toward trust and reconciliation.",
+          "start_time": "2026-12-21T11:00:00Z",
+          "end_time": "2026-12-21T13:59:00Z",
+          "list_image": "AnmolCinemaSapoot207328976e938b8fcd247faa20fd57b3fca686a.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaJigar1116953eb3a976f519b4d428148c20e3cbd7878",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Jigar",
+          "title": "Jigar",
+          "tags": [
+            "Action",
+            "Revenge Drama",
+            "Martial Arts",
+            "Revenge",
+            "martial arts",
+            "betrayal",
+            "sister's murder",
+            "wrestling",
+            "friendship gone wrong",
+            "justice",
+            "transformationAjay Devgn",
+            "Karisma Kapoor",
+            "Ajit Khan",
+            "Saba Akhtar",
+            "Salim Akhtar",
+            "Samad Akhtar",
+            "Shama Akhtar"
+          ],
+          "duration": 184,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221192900",
+          "description": "When Raju's sister is molested and killed by a dodgy karate boxer, he seeks Baba Thakur's help, to train and become an expert in karate.",
+          "start_time": "2026-12-21T13:59:00Z",
+          "end_time": "2026-12-21T17:03:00Z",
+          "list_image": "ZeeAnmolCinemaJigar1116953eb3a976f519b4d428148c20e3cbd7878.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaJantaKiAdalat469247cf5cb7e92267441ea80ebc58c83ac67e",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Janta Ki Adalat",
+          "title": "Janta Ki Adalat",
+          "tags": [
+            "Action",
+            "Drama",
+            "Janta Ki Adalat",
+            "Mithun Chakraborty",
+            "Gautami Tadimalla",
+            "Madhoo",
+            "Sadashiv AmrapurkarMithun Chakraborty",
+            "Gautami Tadimalla",
+            "Madhoo",
+            "Sadashiv Amrapurkar",
+            "K. C. Bokadia"
+          ],
+          "duration": 134,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261221223300",
+          "description": "DSP Jyoti foils the plans of Shankar, a prisoner who threatens to kill a minister. But she lends her support to Shankar after she hears about the minister's dark secrets and ill intentions.",
+          "start_time": "2026-12-21T17:03:00Z",
+          "end_time": "2026-12-21T19:17:00Z",
+          "list_image": "AnmolCinemaJantaKiAdalat469247cf5cb7e92267441ea80ebc58c83ac67e.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaFillers1911605cd6083d429ce47eb8a7d42b410601ebc",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Fillers",
+          "title": "Fillers",
+          "tags": [
+            "Intermission",
+            "Break",
+            "Promo",
+            "Repeat",
+            "Recap",
+            "Teaser",
+            "Rerun",
+            "Montage",
+            "Advertisement",
+            "Transition Filler"
+          ],
+          "duration": 13,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261222004700",
+          "description": "Catch nonstop entertainment with back-to-back promos, music, and fun fillers from your favorite movies and shows. Perfect for binge-watching and keeping the excitement alive!",
+          "start_time": "2026-12-21T19:17:00Z",
+          "end_time": "2026-12-21T19:30:00Z",
+          "list_image": "AnmolCinemaFillers1911605cd6083d429ce47eb8a7d42b410601ebc.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping459925786b24ee2e0a474a82b9ef56ec322439",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261222010000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-21T19:30:00Z",
+          "end_time": "2026-12-21T20:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping459925786b24ee2e0a474a82b9ef56ec322439.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaSriRamMandir7322287d27f1ecaa1444ad8fccb3d7395afc88",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Sri Ram Mandir",
+          "title": "Sri Ram Mandir",
+          "tags": [
+            "Religious",
+            "Devotion",
+            "Ramayana",
+            "Lord Rama",
+            "Hindu Mythology",
+            "Temples",
+            "Faith",
+            "Pilgrimage",
+            "Spiritual Journey",
+            "Nagarjuna",
+            "Suman",
+            "SnehaGood vs. EvilNagarjuna",
+            "Sneha",
+            "Konda Krishnam Raju"
+          ],
+          "duration": 145,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261222020000",
+          "description": "Gopanna marries Kamala and gets a job of Tahasildar for Husnabad where he is inspired by the devotion of Dammakka towards Lord Rama. He becomes a devotee himself and vows to build a Ram Mandir.",
+          "start_time": "2026-12-21T20:30:00Z",
+          "end_time": "2026-12-21T22:55:00Z",
+          "list_image": "AnmolCinemaSriRamMandir7322287d27f1ecaa1444ad8fccb3d7395afc88.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaMahabharat4812518e26968631fc4e4da61187aef0f90740",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Mahabharat",
+          "title": "Mahabharat",
+          "tags": [
+            "Kauravas",
+            "Pandavas",
+            "Kuru clan",
+            "Hastinapur",
+            "throne",
+            "dynasty",
+            "rivalry",
+            "war",
+            "Kurukshetra",
+            "power Action"
+          ],
+          "duration": 35,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261222042500",
+          "description": "A family fight over the throne of Hastinapur pits the Kauravas against the Pandavas, sparking the massive Kurukshetra War and a struggle for power.",
+          "start_time": "2026-12-21T22:55:00Z",
+          "end_time": "2026-12-21T23:30:00Z",
+          "list_image": "AnmolCinemaMahabharat4812518e26968631fc4e4da61187aef0f90740.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping459925489b07a85aed4cca930f2c6b8f8e3970",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261222050000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-21T23:30:00Z",
+          "end_time": "2026-12-22T00:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping459925489b07a85aed4cca930f2c6b8f8e3970.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping4599254ca4696c09a7477a8bcb34c67142d600",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261222060000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-22T00:30:00Z",
+          "end_time": "2026-12-22T01:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping4599254ca4696c09a7477a8bcb34c67142d600.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaAkbarBirbal48943052142a06f55b4fd695411686161b795b",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Akbar Birbal",
+          "title": "Akbar Birbal",
+          "tags": [
+            "mughal empire",
+            "witty advisor",
+            "royal court",
+            "historical comedy",
+            "moral lessons",
+            "indian folklore",
+            "clever tricks",
+            "emperor akbar",
+            "minister birbal",
+            "justice servedGanesh Divekar",
+            "Samay Thakkar",
+            "Rajeshree Sharma",
+            "Dolly Lopes",
+            "Smita Maroo"
+          ],
+          "duration": 36,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261222070000",
+          "description": "Emperor Akbar and witty Birbal solve problems with humor and wisdom in medieval India, blending folklore and comedy to teach valuable life lessons.",
+          "start_time": "2026-12-22T01:30:00Z",
+          "end_time": "2026-12-22T02:06:00Z",
+          "list_image": "AnmolCinemaAkbarBirbal48943052142a06f55b4fd695411686161b795b.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaRahul468150d421712a6edd4709a63da75c933614d6",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Rahul",
+          "title": "Rahul",
+          "tags": [
+            "Parental divorce",
+            "child trauma",
+            "family conflict",
+            "custody battleShabana Raza",
+            "Yash Pathak",
+            "Rajeshwari Sachdev",
+            "Gulshan Grover",
+            "Jatin Grewal",
+            "Neha Bajpai",
+            "Isha Koppikar",
+            "Subhash Ghai"
+          ],
+          "duration": 194,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261222073600",
+          "description": "Mira defies her family to marry Akash, and they have a son. But growing differences lead to a bitter divorce, with their child caught in the emotional turmoil and suffering the most.",
+          "start_time": "2026-12-22T02:06:00Z",
+          "end_time": "2026-12-22T05:20:00Z",
+          "list_image": "AnmolCinemaRahul468150d421712a6edd4709a63da75c933614d6.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaShoorveer698432ea5e1bf2f31246308ed2c126eb8e55f6",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Shoorveer",
+          "title": "Shoorveer",
+          "tags": [
+            "horse racing",
+            "estranged father",
+            "sports drama",
+            "family feud",
+            "jockey rivalry",
+            "revenge",
+            "forbidden love",
+            "interloperRakul Preet Singh",
+            "Jagapati Babu",
+            "Sai Dharam Tej",
+            "Nallamalupu Bujji",
+            "Tagore B. Madhu"
+          ],
+          "duration": 151,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261222105000",
+          "description": "An elite team of Indian fighters take on covert missions to defend the nation from threats, showcasing courage, tactical genius, and national pride in every operation.",
+          "start_time": "2026-12-22T05:20:00Z",
+          "end_time": "2026-12-22T07:51:00Z",
+          "list_image": "AnmolCinemaShoorveer698432ea5e1bf2f31246308ed2c126eb8e55f6.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaKishenKanhaiya996574bbbbd14661a84d83a6e939651641dcbb",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Kishen Kanhaiya",
+          "title": "Kishen Kanhaiya",
+          "tags": [
+            "twin brothers",
+            "separated at birth",
+            "mistaken identity",
+            "double role",
+            "revenge",
+            "family drama",
+            "action comedyAnil Kapoor",
+            "Amrish Puri",
+            "Madhuri Dixit",
+            "Bindu",
+            "Shilpa Shirodkar",
+            "Rakesh Roshan"
+          ],
+          "duration": 175,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261222132100",
+          "description": "Twin brothers are separated at birth and in adulthood, their identities are swapped.",
+          "start_time": "2026-12-22T07:51:00Z",
+          "end_time": "2026-12-22T10:46:00Z",
+          "list_image": "AnmolCinemaKishenKanhaiya996574bbbbd14661a84d83a6e939651641dcbb.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaEntertainment4961237d7f185e8e8941818f651d12bbad0add",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Entertainment",
+          "title": "Entertainment",
+          "tags": [
+            "bollywood comedy",
+            "dog heir",
+            "slapstick humor",
+            "inheritance rivalry",
+            "millionaire petAkshay Kumar",
+            "Tamannaah Bhatia",
+            "Mithun Chakraborty",
+            "Sonu Sood",
+            "Krushna Abhishek",
+            "Johnny Lever",
+            "Prakash Raj",
+            "Dalip Tahil",
+            "Riteish Deshmukh",
+            "Shreyas Talpade",
+            "Remo D'Souza",
+            "Ramesh S. Taurani"
+          ],
+          "duration": 160,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261222161600",
+          "description": "Akhil's life goes haywire when he finds out that he is the heir to 3000 crore rupees and that the entire estate is going to a dog!",
+          "start_time": "2026-12-22T10:46:00Z",
+          "end_time": "2026-12-22T13:26:00Z",
+          "list_image": "AnmolCinemaEntertainment4961237d7f185e8e8941818f651d12bbad0add.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaShatak21832810c873cb90f044782814a72e684d1041a",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Shatak",
+          "title": "Shatak",
+          "tags": [
+            "Drama"
+          ],
+          "duration": 136,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261222185600",
+          "description": "Following a hundred years of history, this story reveals how a small organization steadily grew its reach, purpose, and membership to gain massive influence across society.",
+          "start_time": "2026-12-22T13:26:00Z",
+          "end_time": "2026-12-22T15:42:00Z",
+          "list_image": "AnmolCinemaShatak21832810c873cb90f044782814a72e684d1041a.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaNarsimha2073418c29bdfbb8a3d4e3287190d7c96db13f0",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Narsimha",
+          "title": "Narsimha",
+          "tags": [
+            "ction drama",
+            "communal riots",
+            "ruthless landlord",
+            "revenge saga",
+            "moral awakening",
+            "alcoholism recovery",
+            "political corruption",
+            "star crossed lovers",
+            "mythological allegory",
+            "tyranny resistance",
+            "underworld henchmanSunny Deol",
+            "Dimple Kapadia",
+            "Ravi Behl",
+            "Urmila Matondkar",
+            "Om Puri",
+            "N. Chandra"
+          ],
+          "duration": 214,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261222211200",
+          "description": "A fearless man stands against corruption and crime, delivering justice with strength and intensity, as his journey unfolds through action packed confrontations and moral battles.",
+          "start_time": "2026-12-22T15:42:00Z",
+          "end_time": "2026-12-22T19:16:00Z",
+          "list_image": "AnmolCinemaNarsimha2073418c29bdfbb8a3d4e3287190d7c96db13f0.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaFillers19116058996801c4a3b49c090f6862b60a1d652",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Fillers",
+          "title": "Fillers",
+          "tags": [
+            "Intermission",
+            "Break",
+            "Promo",
+            "Repeat",
+            "Recap",
+            "Teaser",
+            "Rerun",
+            "Montage",
+            "Advertisement",
+            "Transition Filler"
+          ],
+          "duration": 14,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261223004600",
+          "description": "Catch nonstop entertainment with back-to-back promos, music, and fun fillers from your favorite movies and shows. Perfect for binge-watching and keeping the excitement alive!",
+          "start_time": "2026-12-22T19:16:00Z",
+          "end_time": "2026-12-22T19:30:00Z",
+          "list_image": "AnmolCinemaFillers19116058996801c4a3b49c090f6862b60a1d652.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping45992514eb08c208bf4faab41afd50d9eb167e",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261223010000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-22T19:30:00Z",
+          "end_time": "2026-12-22T20:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping45992514eb08c208bf4faab41afd50d9eb167e.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918a5b3b1019007461086a789727d8592fe",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 66,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261223020000",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-22T20:30:00Z",
+          "end_time": "2026-12-22T21:36:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918a5b3b1019007461086a789727d8592fe.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaFillers19116058466a0ed75684570891a9db5b338fd6d",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Fillers",
+          "title": "Fillers",
+          "tags": [
+            "Intermission",
+            "Break",
+            "Promo",
+            "Repeat",
+            "Recap",
+            "Teaser",
+            "Rerun",
+            "Montage",
+            "Advertisement",
+            "Transition Filler"
+          ],
+          "duration": 7,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261223030600",
+          "description": "Catch nonstop entertainment with back-to-back promos, music, and fun fillers from your favorite movies and shows. Perfect for binge-watching and keeping the excitement alive!",
+          "start_time": "2026-12-22T21:36:00Z",
+          "end_time": "2026-12-22T21:43:00Z",
+          "list_image": "AnmolCinemaFillers19116058466a0ed75684570891a9db5b338fd6d.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie45991899a8753efdeb4c87b3c75841c3259416",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 107,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261223031300",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-22T21:43:00Z",
+          "end_time": "2026-12-22T23:30:00Z",
+          "list_image": "ZeeAnmolCinemaMovie45991899a8753efdeb4c87b3c75841c3259416.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping45992532d668c6e91e45f6b612c7f74fe8f241",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261223050000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-22T23:30:00Z",
+          "end_time": "2026-12-23T00:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping45992532d668c6e91e45f6b612c7f74fe8f241.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping4599251c20566eeea84140853ec88a1265f60d",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 65,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261223060000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-23T00:30:00Z",
+          "end_time": "2026-12-23T01:35:00Z",
+          "list_image": "AnmolCinemaTeleShopping4599251c20566eeea84140853ec88a1265f60d.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918c4b3dd155c6c4b2eafd366752d60e296",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 183,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261223070500",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-23T01:35:00Z",
+          "end_time": "2026-12-23T04:38:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918c4b3dd155c6c4b2eafd366752d60e296.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie4599181ff500c578f348709ecae4465be8f50f",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 203,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261223100800",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-23T04:38:00Z",
+          "end_time": "2026-12-23T08:01:00Z",
+          "list_image": "ZeeAnmolCinemaMovie4599181ff500c578f348709ecae4465be8f50f.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918c2cda2155dbe46b0b1f9e616d4ec27c2",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 183,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261223133100",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-23T08:01:00Z",
+          "end_time": "2026-12-23T11:04:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918c2cda2155dbe46b0b1f9e616d4ec27c2.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918c2216da0760c4ba587fe4003d940fb4a",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 176,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261223163400",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-23T11:04:00Z",
+          "end_time": "2026-12-23T14:00:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918c2216da0760c4ba587fe4003d940fb4a.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918671fd35f8c9449dba55afd8ff57d5208",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 184,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261223193000",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-23T14:00:00Z",
+          "end_time": "2026-12-23T17:04:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918671fd35f8c9449dba55afd8ff57d5208.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie4599188efb467ec0fe4326a390c6851e8416c1",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 146,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261223223400",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-23T17:04:00Z",
+          "end_time": "2026-12-23T19:30:00Z",
+          "list_image": "ZeeAnmolCinemaMovie4599188efb467ec0fe4326a390c6851e8416c1.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping459925be3f0c3bc405408092037041b548d46b",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261224010000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-23T19:30:00Z",
+          "end_time": "2026-12-23T20:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping459925be3f0c3bc405408092037041b548d46b.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918cf722f05ee2c4993832295b20a008d09",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 149,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261224020000",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-23T20:30:00Z",
+          "end_time": "2026-12-23T22:59:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918cf722f05ee2c4993832295b20a008d09.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918caf9ad63052944f8b8e805ab1f07c74c",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 31,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261224042900",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-23T22:59:00Z",
+          "end_time": "2026-12-23T23:30:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918caf9ad63052944f8b8e805ab1f07c74c.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping459925e85730be1e9b4c7c9f1f70895f753bfa",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261224050000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-23T23:30:00Z",
+          "end_time": "2026-12-24T00:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping459925e85730be1e9b4c7c9f1f70895f753bfa.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping4599250544fe39cb3e4f84bc25ed6d21f9f56b",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261224060000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-24T00:30:00Z",
+          "end_time": "2026-12-24T01:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping4599250544fe39cb3e4f84bc25ed6d21f9f56b.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918452aa80119f243c89ef852cdb43ad4d7",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 168,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261224070000",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-24T01:30:00Z",
+          "end_time": "2026-12-24T04:18:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918452aa80119f243c89ef852cdb43ad4d7.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie4599189d40e4e78b574e6890a816ff830f5444",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 190,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261224094800",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-24T04:18:00Z",
+          "end_time": "2026-12-24T07:28:00Z",
+          "list_image": "ZeeAnmolCinemaMovie4599189d40e4e78b574e6890a816ff830f5444.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918a9e70b94369c492bbc14ca0044cc6575",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 223,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261224125800",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-24T07:28:00Z",
+          "end_time": "2026-12-24T11:11:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918a9e70b94369c492bbc14ca0044cc6575.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918e4fb1350c01e4798bad001a2e6c85196",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 169,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261224164100",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-24T11:11:00Z",
+          "end_time": "2026-12-24T14:00:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918e4fb1350c01e4798bad001a2e6c85196.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie4599180a6155a31b2548708e38da8b12f52d12",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 188,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261224193000",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-24T14:00:00Z",
+          "end_time": "2026-12-24T17:08:00Z",
+          "list_image": "ZeeAnmolCinemaMovie4599180a6155a31b2548708e38da8b12f52d12.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918382a78d5bbd744439eebcac4a5ceab3c",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 142,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261224223800",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-24T17:08:00Z",
+          "end_time": "2026-12-24T19:30:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918382a78d5bbd744439eebcac4a5ceab3c.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping459925eee18ff73a264a50a5ff5b04d8930819",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261225010000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-24T19:30:00Z",
+          "end_time": "2026-12-24T20:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping459925eee18ff73a264a50a5ff5b04d8930819.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918d4542b57ff714cbeaf8ee1d860bdbde1",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 142,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261225020000",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-24T20:30:00Z",
+          "end_time": "2026-12-24T22:52:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918d4542b57ff714cbeaf8ee1d860bdbde1.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaFillers1911605241bf86aade84c70a6a28856901af70c",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Fillers",
+          "title": "Fillers",
+          "tags": [
+            "Intermission",
+            "Break",
+            "Promo",
+            "Repeat",
+            "Recap",
+            "Teaser",
+            "Rerun",
+            "Montage",
+            "Advertisement",
+            "Transition Filler"
+          ],
+          "duration": 38,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261225042200",
+          "description": "Catch nonstop entertainment with back-to-back promos, music, and fun fillers from your favorite movies and shows. Perfect for binge-watching and keeping the excitement alive!",
+          "start_time": "2026-12-24T22:52:00Z",
+          "end_time": "2026-12-24T23:30:00Z",
+          "list_image": "AnmolCinemaFillers1911605241bf86aade84c70a6a28856901af70c.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping45992510224c0738104955942996e47ed1d08f",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261225050000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-24T23:30:00Z",
+          "end_time": "2026-12-25T00:30:00Z",
+          "list_image": "AnmolCinemaTeleShopping45992510224c0738104955942996e47ed1d08f.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaTeleShopping459925ce3650d067074d86a3616496a5ef4b3c",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Teleshopping",
+          "title": "Teleshopping",
+          "tags": [
+            "Shopping",
+            "Deals",
+            "Products",
+            "Offers",
+            "Convenience",
+            "Savings",
+            "Gadgets",
+            "Home",
+            "Lifestyle",
+            "Buy TeleShopping"
+          ],
+          "duration": 63,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261225060000",
+          "description": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home.",
+          "start_time": "2026-12-25T00:30:00Z",
+          "end_time": "2026-12-25T01:33:00Z",
+          "list_image": "AnmolCinemaTeleShopping459925ce3650d067074d86a3616496a5ef4b3c.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "AnmolCinemaMahabharat481251c7348c1b7e2a4a7f9c2fc115644816bc",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Mahabharat",
+          "title": "Mahabharat",
+          "tags": [
+            "Kauravas",
+            "Pandavas",
+            "Kuru clan",
+            "Hastinapur",
+            "throne",
+            "dynasty",
+            "rivalry",
+            "war",
+            "Kurukshetra",
+            "power Action"
+          ],
+          "duration": 38,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261225070300",
+          "description": "A family fight over the throne of Hastinapur pits the Kauravas against the Pandavas, sparking the massive Kurukshetra War and a struggle for power.",
+          "start_time": "2026-12-25T01:33:00Z",
+          "end_time": "2026-12-25T02:11:00Z",
+          "list_image": "AnmolCinemaMahabharat481251c7348c1b7e2a4a7f9c2fc115644816bc.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie4599181c7a208592e34894b483821ee10e60d5",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 148,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261225074100",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-25T02:11:00Z",
+          "end_time": "2026-12-25T04:39:00Z",
+          "list_image": "ZeeAnmolCinemaMovie4599181c7a208592e34894b483821ee10e60d5.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918dbb0c514218d482b96c1efc263949144",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 201,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261225100900",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-25T04:39:00Z",
+          "end_time": "2026-12-25T08:00:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918dbb0c514218d482b96c1efc263949144.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918478abfd4ff714f629ba22197d07bd8ea",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 157,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261225133000",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-25T08:00:00Z",
+          "end_time": "2026-12-25T10:37:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918478abfd4ff714f629ba22197d07bd8ea.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie4599182cbb8757e58a4f54b6defa7a0f6bf633",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 168,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261225160700",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-25T10:37:00Z",
+          "end_time": "2026-12-25T13:25:00Z",
+          "list_image": "ZeeAnmolCinemaMovie4599182cbb8757e58a4f54b6defa7a0f6bf633.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918cb50f75b26ee43c386449e2e8f20c567",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 232,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261225185500",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-25T13:25:00Z",
+          "end_time": "2026-12-25T17:17:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918cb50f75b26ee43c386449e2e8f20c567.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAnmolCinemaMovie459918355d7ec9bf0a42b3b4f07ad5418cebb9",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Movie",
+          "title": "Movie",
+          "tags": [
+            "Career"
+          ],
+          "duration": 133,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050065-20261225224700",
+          "description": "The name of the movie is yet to be announced by the channel.",
+          "start_time": "2026-12-25T17:17:00Z",
+          "end_time": "2026-12-25T19:30:00Z",
+          "list_image": "ZeeAnmolCinemaMovie459918355d7ec9bf0a42b3b4f07ad5418cebb9.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeanmolcinema"
+          },
+          "languages": [
+            "hi"
+          ],
+          "audio_languages": [
+            "hi"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        }
+      ]
     },
     "0-9-aajtak": {
       "meta": {
