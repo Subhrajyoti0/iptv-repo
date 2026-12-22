@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:41:29.997Z",
+  "generated_at": "2026-12-22T13:20:11.229Z",
   "mode": "gwapi-start-end",
   "start": 0,
   "end": 5,
@@ -195233,7 +195233,7 @@
         "name": "Zee South Flix",
         "image": {
           "cover": "1920x77089a2c84eb1c54a37bbd2df0f364407c950f9d1f94c8b4a61b0471ac5dea4495b",
-          "app_cover": "1920x1080appcover6b5a790bf3044c4aa734703dfa1783a9bdb567b9859d45d09a9cef3eaba888dc",
+          "app_cover": "1920x1080appcovercaecfc77b91f45b296c41d19ee677e240f70ee508c6f4c54b2a04663a25fa198",
           "list": "1920x1080list07a4a854b3a0461682960a7e1d634e8c3c9858e686534ec99acb6e8c272e64e4",
           "channel_square": "386x386eae80dd44994455296fb528613217a9077eff9e311244aea8f7a64879698d5e0",
           "channel_list": "360x2031be1eddaf31e4f0ea7c4f79bb1cbc3a7fd26590f53c842d5a319011910b34a8f",
@@ -195249,7 +195249,7 @@
           "hd_tile": "1920x108054a3dfb553c14757813c5514e8752164586b41530edf4b22b8f45ffcc1c19d81",
           "2x3_hd_poster": "2000x30001093432e61304d35bb00bf1c64406cc044304054b4654480b734216f7972ab83",
           "title_logo": "4320x275070565c4f5b6c46049a41c92ceba6fdb6ea6d3c2823204af7ac1a1efa98476a75",
-          "tv_banner": "3840x2160tvbanner984acd2f99834429a96804be04741ac374c4518cf3a2494785720962757d2a10",
+          "tv_banner": "3840x2160tvbannerfbadd8e866f942d9987bad31d8b9f9464ca9d19931364013a60ce64404d3232c",
           "motion_app_cover": "",
           "motion_cover": "",
           "motion_vert_banner": "",
@@ -407652,7 +407652,7 @@
         "name": "Zee Horror Nights",
         "image": {
           "cover": "1920x770045d823ac0724bbe93b282ac315f8cd0b8025f0058ea4b2996cad660f2fdbdab",
-          "app_cover": "1920x1080appcoverc6f1c02e50f942219c3dc0fe126906023f7d4750d84741f3826ddb7cd4146a88",
+          "app_cover": "1920x1080appcover0a4cab0226354d8aa084d72b762d2c76b3d8ffae31664ca7aaa811c50ebda3b0",
           "list": "1920x1080list3269c57a1ad04fc8bce68f11b814e7e8095f65623480426b942d9c6ce8a0d224",
           "channel_square": "386x38677a4eae10cf444a2a6ba99566db6dc677e1ee72687594a6d9c66bd777fcddc77",
           "channel_list": "360x2031c26c51ef51d46c0bb5c35b31b920ab293d0cb107cc148c7a43659c5ce7e5333",
@@ -407668,7 +407668,7 @@
           "hd_tile": "1920x10803ef7a09468704fe3b1b47c6a361a34f341d2314d782b4786ba71ef8ec1416ead",
           "2x3_hd_poster": "2000x3000dfdf3975778e4926a529ef86d32d7a429d953bdb69974307be7250070c40415f",
           "title_logo": "4320x2750c63b5388d7944895854e3732d83b360946c86fd627cd4521861a98a957c6b1dd",
-          "tv_banner": "3840x2160tvbanner9ba984066bc44ba38b7254c304acc4d07cf8ed6cdc0a4ff3a17f221a9d328534",
+          "tv_banner": "3840x2160tvbanner8f80fab5751c40e798e04dec84591e40fcd23b9023d543029c08ae0d36cb8f54",
           "motion_app_cover": "",
           "motion_cover": "",
           "motion_vert_banner": "",
@@ -421891,7 +421891,7 @@
         "name": "Zee Dil Se",
         "image": {
           "cover": "1920x770089ef65b4360471099d1b8397d14dd4e6f15ca30e47a406c8ae5e51d902b5664",
-          "app_cover": "1920x1080appcoverd69bb263513b473ba4104c3bd8920ad70d2d309e6885448889c314f4d449aafc",
+          "app_cover": "1920x1080appcover6058c56653e844748c9bde0778bb7481671405a6a33845039986a9eb6ee4ab42",
           "list": "1920x1080list9ee6725dfbdf45d497d548ccb87be8a4a25883f2362b439e822e314c8197641a",
           "channel_square": "386x386e524c528b63147a9918ef0301e59ff6136e75a528f5c44cb848252a092dcee1d",
           "channel_list": "360x2030b5d5e3715d04c5dbbed0d53279f84f535eee550e95e4fe9bf280bbda1554ed6",
@@ -421907,7 +421907,7 @@
           "hd_tile": "1920x10801e2339f155704fcb99bfdc02443c0647ace5442d4cb74c8eb91d54ce908c59cd",
           "2x3_hd_poster": "2000x3000e445b188001346ceb2b87c3823a23faf1bbc1692afc84ba4b03fa6fad0f23c0f",
           "title_logo": "4320x27505580c5de8a374730ae676fbef5dd97c980f8ca3aa51644068bec27f319eae603",
-          "tv_banner": "3840x2160tvbanner7bdaac1d3dd14bfb84bf7ccf1b51aa24fe33472b9427475a997420e917b50a94",
+          "tv_banner": "3840x2160tvbannerbe312ee92dd245628a2f1f0c4e6b79404ce2d4be966e45339c2c7428290a5db9",
           "motion_app_cover": "",
           "motion_cover": "",
           "motion_vert_banner": "",
@@ -446919,7 +446919,7 @@
         "name": "Zee Comedy Nation",
         "image": {
           "cover": "1920x7709b46a105af8a4644a7694a3db2017c8243fb9ca757ce4059b5cdb14522d2aa62",
-          "app_cover": "1920x1080appcover551563c46e4841c287b4e125d75fa45e640a82e8091f44e99d4bf107ad719841",
+          "app_cover": "1920x1080appcoverb85ff5f352e442f6a87f50a3583e6e5cc2072e894e20471ba0149abe469cefd6",
           "list": "1920x1080list58629534e5c049ee94b11a45244de60f4002a713b39f4a809fd929f0fef661eb",
           "channel_square": "386x386feb79579d16e49a692380ea714a34afc8360167b6fc9432baad4faf8bd456117",
           "channel_list": "360x203a2407fa3acbd454abd2e7551f6519516d9c7b82530de4c19bfbaf09cf59e8bef",
@@ -446935,7 +446935,7 @@
           "hd_tile": "1920x1080375fba4dfc994f1cbc6c604cc1f0714d2bed477ac8ca4ac5905edb4309afbef8",
           "2x3_hd_poster": "2000x3000304ea62812c5471699a2540d980e70c2153af2ccedcd405fa2e385437b3e8cbe",
           "title_logo": "4320x27507e2951a191da436e9b84149d8d281f5318ae70b408be40ada96ab35bf5b7243c",
-          "tv_banner": "3840x2160tvbanner83e502dde4354e038b2637b7928c0ce4d9b00308b5d14040b7f3eff9b9b001f2",
+          "tv_banner": "3840x2160tvbanner8ba5ab8862eb46d8b0c21f42097260013aa3ae27a5d4479f9df81be1c9545c72",
           "motion_app_cover": "",
           "motion_cover": "",
           "motion_vert_banner": "",
@@ -479993,7 +479993,7 @@
         "name": "Zee Cine Classic",
         "image": {
           "cover": "1920x770ba3c444df56346eb9b1d60f345cbf54bb316ba39c5aa41a7aff9540cfea8a2d6",
-          "app_cover": "1920x1080appcoverb717e3c796e84cdbbcc411b382db81eb55fa7d1bd54547a29d63d63b9f7a978c",
+          "app_cover": "1920x1080appcover63abf5f43eab455e852f76d545037ab0ec0d63d5304e4ca2ab79f36d1c35a8d6",
           "list": "1920x1080list1e2bc3affcca4ac7acef19bb3e0f2e5cbbbd0d6b729546269b2236659d38dddf",
           "channel_square": "386x386fc8aedec90434726a9587d94c8204380f820b748a6224a29816c38f274da23dd",
           "channel_list": "360x2033e41b2d85a9e4d42bc6371aeebf6405c8ae5ffe985a640ca8b409bed8c7d5666",
@@ -480009,7 +480009,7 @@
           "hd_tile": "1920x1080a715fdde7f874d06a0caac8070f0715bae67fc08b34a48abbc2cfbfc48641d47",
           "2x3_hd_poster": "2000x300013851d2c892d4cdcbf139b0ca8684e0be7a10a15d3594cb7a3fc8a9bae8b909e",
           "title_logo": "4320x2750dc4435db577e4919b6d8bf22ce1ca7f0dfd2de28af6043c490b9b5e60e31777a",
-          "tv_banner": "3840x2160tvbannerfa89ca8c1c0e4d77a8afb1443eb121f7658e348cdd13460597d0db5f8d60c70a",
+          "tv_banner": "3840x2160tvbanner11089112c0254b70929baf18f0c07317878fcaa91e0c423782ef82143fc9c78b",
           "motion_app_cover": "",
           "motion_cover": "",
           "motion_vert_banner": "",
@@ -978606,6 +978606,46 @@
           ]
         }
       ]
+    },
+    "0-9-9z51123431": {
+      "meta": {
+        "id": "0-9-9z51123431",
+        "name": " Zee Magic",
+        "image": {
+          "cover": "1920x770de42b1dfa97a4d42adc3defbc603705f04ae8a6d5967493cb4530cf2ac97a034",
+          "app_cover": "1920x1080appcover5febdf28bc9f4111bbc7f52ea5baa324b334b0bd724642aba64fc4373b257df4",
+          "list": "1920x1080listba567baef84942f79a2e3ac849cbbad88835be0326c54b7cb31ccb733c5f0650",
+          "channel_square": "386x386ab49d2bc083c4dbcb87c095e3bf87a9af668f331129a4501b432b07110dc4ec7",
+          "channel_list": "360x203fde084dfc96c48debbd6c434a4a1441df47ee4e722304b14a823c64748515eb5",
+          "channel_web": "170x12082055ffa8de14cc5a771d804530275089c9c560d45d64931b25a3c6c7a51ff21",
+          "square": "374x37432d5e62d169f453faa8f7b411d4f906545d532b2237d435d8bdc3e32a824a486",
+          "tv_cover": "",
+          "portrait": "720x1080withlogo6690f51b5e134951bf66b17387e59da55e533ed054264463a5b275416a45da9b",
+          "listclean": "1920x1080listd2a344785f2f456981d457b7f767b263",
+          "portraitclean": "1920x548c25e16ca9a0c4709829019935408b7046242dd32835044aa83e05787d9048e45",
+          "homefeed-launcher-sticker": "1920x457b0b0fbcd6b074634851ac238e12d5e511ce489107bd74a39b90e337e645f3f94",
+          "vert_banner": "845x10802afa1b7086a04c5dbbb54f322034dfd06de5295d0c174c1c92a028fe0267d195",
+          "4k_banner": "",
+          "hd_tile": "",
+          "2x3_hd_poster": "2000x3000553b071912054ea09084387e68369d46751e22812d274793a16238386aa5c912",
+          "title_logo": "4320x2750c7e0e43166354d9ea6e8d9dfdab2bfdd9ea31a8a81e14415a2b22a374b78eec2",
+          "tv_banner": "3840x2160tvbannerc49eea51e62b455eb3519f8bcada2967a83e39c99b09460b9bd1012ffdc37d07",
+          "motion_app_cover": "",
+          "motion_cover": "",
+          "motion_vert_banner": "",
+          "motion_homefeed-launcher-sticker": "",
+          "home_hero_banner": "2000x3000heroe575ff95c026478daa0eec4f9e8e541a3d7f80a655064140bda7fad9cad9d9a3",
+          "sports_page_banner": "",
+          "kids_mobile_banner": "",
+          "top_10_kids": "",
+          "tv_vertical_ctv": "",
+          "2x3_hd_portrait": "2000x3000553b071912054ea09084387e68369d46cf6b925784de4b249acd923f6c0a36f8"
+        },
+        "languages": [
+          "fr"
+        ]
+      },
+      "epg": []
     }
   }
 }
