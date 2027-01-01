@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:57:11.192Z",
+  "generated_at": "2027-01-01T14:21:53.296Z",
   "mode": "gwapi-start-end",
   "start": 0,
   "end": 5,
@@ -470435,2114 +470435,7 @@
           "hi"
         ]
       },
-      "epg": [
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie21430314d046cd939bc4880a83c3ac04f03a808",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 133,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270101011900",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2026-12-31T19:49:00Z",
-          "end_time": "2026-12-31T22:02:00Z",
-          "list_image": "ZeeCineClassicMovie21430314d046cd939bc4880a83c3ac04f03a808.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031c41fa80722864212a2d7c25e2d476caa",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 148,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270101033200",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2026-12-31T22:02:00Z",
-          "end_time": "2027-01-01T00:30:00Z",
-          "list_image": "ZeeCineClassicMovie2143031c41fa80722864212a2d7c25e2d476caa.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie214303167ce0b5f93d948c9a70b124781aa0eae",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 131,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270101060000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-01T00:30:00Z",
-          "end_time": "2027-01-01T02:41:00Z",
-          "list_image": "ZeeCineClassicMovie214303167ce0b5f93d948c9a70b124781aa0eae.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie21430314aa2ba0ae1394d0b92a392179d33baaa",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 199,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270101081100",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-01T02:41:00Z",
-          "end_time": "2027-01-01T06:00:00Z",
-          "list_image": "ZeeCineClassicMovie21430314aa2ba0ae1394d0b92a392179d33baaa.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie214303127350fbc740b4f6d80d7db2d360287dc",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 148,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270101113000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-01T06:00:00Z",
-          "end_time": "2027-01-01T08:28:00Z",
-          "list_image": "ZeeCineClassicMovie214303127350fbc740b4f6d80d7db2d360287dc.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031f06c10e586664082a43676c5b0597148",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 180,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270101135800",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-01T08:28:00Z",
-          "end_time": "2027-01-01T11:28:00Z",
-          "list_image": "ZeeCineClassicMovie2143031f06c10e586664082a43676c5b0597148.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031d3d32769eedf427db9a20ee0838abbbd",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 168,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270101165800",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-01T11:28:00Z",
-          "end_time": "2027-01-01T14:16:00Z",
-          "list_image": "ZeeCineClassicMovie2143031d3d32769eedf427db9a20ee0838abbbd.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie21430319520a09f2a0946b9a40194f17d404ca2",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 139,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270101194600",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-01T14:16:00Z",
-          "end_time": "2027-01-01T16:35:00Z",
-          "list_image": "ZeeCineClassicMovie21430319520a09f2a0946b9a40194f17d404ca2.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031191b41dbaa3b4528b45e87330c330ceb",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 185,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270101220500",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-01T16:35:00Z",
-          "end_time": "2027-01-01T19:40:00Z",
-          "list_image": "ZeeCineClassicMovie2143031191b41dbaa3b4528b45e87330c330ceb.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031488e98ea710147a9b1f8d5db98e1ebe0",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 178,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270102011000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-01T19:40:00Z",
-          "end_time": "2027-01-01T22:38:00Z",
-          "list_image": "ZeeCineClassicMovie2143031488e98ea710147a9b1f8d5db98e1ebe0.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031f0bb57b3d2a841709d8313813f4a0085",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 153,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270102040800",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-01T22:38:00Z",
-          "end_time": "2027-01-02T01:11:00Z",
-          "list_image": "ZeeCineClassicMovie2143031f0bb57b3d2a841709d8313813f4a0085.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie214303137276f3505d540f3b305dbd8d28fb027",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 98,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270102064100",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-02T01:11:00Z",
-          "end_time": "2027-01-02T02:49:00Z",
-          "list_image": "ZeeCineClassicMovie214303137276f3505d540f3b305dbd8d28fb027.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie21430313235ce799f6344c2a4084ab1e4ea2d6a",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 147,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270102081900",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-02T02:49:00Z",
-          "end_time": "2027-01-02T05:16:00Z",
-          "list_image": "ZeeCineClassicMovie21430313235ce799f6344c2a4084ab1e4ea2d6a.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie21430316635e4bb3a354369bf37abf49b6a32e7",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 180,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270102104600",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-02T05:16:00Z",
-          "end_time": "2027-01-02T08:16:00Z",
-          "list_image": "ZeeCineClassicMovie21430316635e4bb3a354369bf37abf49b6a32e7.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031b24e30e610624d48b0f81029d8e03bcc",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 192,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270102134600",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-02T08:16:00Z",
-          "end_time": "2027-01-02T11:28:00Z",
-          "list_image": "ZeeCineClassicMovie2143031b24e30e610624d48b0f81029d8e03bcc.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031a166b63ba8074563bdf0dbd44a1728f3",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 139,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270102165800",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-02T11:28:00Z",
-          "end_time": "2027-01-02T13:47:00Z",
-          "list_image": "ZeeCineClassicMovie2143031a166b63ba8074563bdf0dbd44a1728f3.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031589102fa5f244962b19ddbe003972823",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 186,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270102191700",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-02T13:47:00Z",
-          "end_time": "2027-01-02T16:53:00Z",
-          "list_image": "ZeeCineClassicMovie2143031589102fa5f244962b19ddbe003972823.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031fcafa8355e8d4a348f2494b3af50c7ce",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 193,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270102222300",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-02T16:53:00Z",
-          "end_time": "2027-01-02T20:06:00Z",
-          "list_image": "ZeeCineClassicMovie2143031fcafa8355e8d4a348f2494b3af50c7ce.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie21430312bbee5edd5bf4181bf9e7adaaceadb31",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 154,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270103013600",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-02T20:06:00Z",
-          "end_time": "2027-01-02T22:40:00Z",
-          "list_image": "ZeeCineClassicMovie21430312bbee5edd5bf4181bf9e7adaaceadb31.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031bb9716a9bf6f499e81dda9a1158fa0d6",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 110,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270103041000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-02T22:40:00Z",
-          "end_time": "2027-01-03T00:30:00Z",
-          "list_image": "ZeeCineClassicMovie2143031bb9716a9bf6f499e81dda9a1158fa0d6.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie21430317c6df1ad18b248baa482be2b7a3fd624",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 47,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270103060000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-03T00:30:00Z",
-          "end_time": "2027-01-03T01:17:00Z",
-          "list_image": "ZeeCineClassicMovie21430317c6df1ad18b248baa482be2b7a3fd624.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031b08ae2f3c7e54246b0f6dc74536edb30",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 107,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270103064700",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-03T01:17:00Z",
-          "end_time": "2027-01-03T03:04:00Z",
-          "list_image": "ZeeCineClassicMovie2143031b08ae2f3c7e54246b0f6dc74536edb30.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie214303196dd31b33eae4df5a22b14543e7649c7",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 180,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270103083400",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-03T03:04:00Z",
-          "end_time": "2027-01-03T06:04:00Z",
-          "list_image": "ZeeCineClassicMovie214303196dd31b33eae4df5a22b14543e7649c7.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie214303134827ddab2f544fe8fb9c191b44a3eb7",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 206,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270103113400",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-03T06:04:00Z",
-          "end_time": "2027-01-03T09:30:00Z",
-          "list_image": "ZeeCineClassicMovie214303134827ddab2f544fe8fb9c191b44a3eb7.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie214303181c135416a554358acf9156d27780e8b",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 180,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270103150000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-03T09:30:00Z",
-          "end_time": "2027-01-03T12:30:00Z",
-          "list_image": "ZeeCineClassicMovie214303181c135416a554358acf9156d27780e8b.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031b524d8aa752a44f2af01edc34a7bade4",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 180,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270103180000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-03T12:30:00Z",
-          "end_time": "2027-01-03T15:30:00Z",
-          "list_image": "ZeeCineClassicMovie2143031b524d8aa752a44f2af01edc34a7bade4.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie21430315db60c9a0bc6414caf67b03361728dde",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 259,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270103210000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-03T15:30:00Z",
-          "end_time": "2027-01-03T19:49:00Z",
-          "list_image": "ZeeCineClassicMovie21430315db60c9a0bc6414caf67b03361728dde.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie214303104445d2ee26c4b1793f9ae3e94910ef0",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 133,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270104011900",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-03T19:49:00Z",
-          "end_time": "2027-01-03T22:02:00Z",
-          "list_image": "ZeeCineClassicMovie214303104445d2ee26c4b1793f9ae3e94910ef0.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031e4cc78f92a5540faa07a45868839aea7",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 148,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270104033200",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-03T22:02:00Z",
-          "end_time": "2027-01-04T00:30:00Z",
-          "list_image": "ZeeCineClassicMovie2143031e4cc78f92a5540faa07a45868839aea7.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031c8c89a7e5ce441e6b90a7f156931f260",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 131,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270104060000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-04T00:30:00Z",
-          "end_time": "2027-01-04T02:41:00Z",
-          "list_image": "ZeeCineClassicMovie2143031c8c89a7e5ce441e6b90a7f156931f260.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031734c3c2c30f44323b3632ac85feee167",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 199,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270104081100",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-04T02:41:00Z",
-          "end_time": "2027-01-04T06:00:00Z",
-          "list_image": "ZeeCineClassicMovie2143031734c3c2c30f44323b3632ac85feee167.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031cfc9ccbcf7594204a2e78a14075751af",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 148,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270104113000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-04T06:00:00Z",
-          "end_time": "2027-01-04T08:28:00Z",
-          "list_image": "ZeeCineClassicMovie2143031cfc9ccbcf7594204a2e78a14075751af.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie21430313443046e4133447da7bb19d5dd8595ee",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 180,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270104135800",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-04T08:28:00Z",
-          "end_time": "2027-01-04T11:28:00Z",
-          "list_image": "ZeeCineClassicMovie21430313443046e4133447da7bb19d5dd8595ee.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie214303167f697f5bdbb4e7ca908ba9a7fb1eaca",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 168,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270104165800",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-04T11:28:00Z",
-          "end_time": "2027-01-04T14:16:00Z",
-          "list_image": "ZeeCineClassicMovie214303167f697f5bdbb4e7ca908ba9a7fb1eaca.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031880ac907c2074d00ba93fd1f52d38684",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 139,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270104194600",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-04T14:16:00Z",
-          "end_time": "2027-01-04T16:35:00Z",
-          "list_image": "ZeeCineClassicMovie2143031880ac907c2074d00ba93fd1f52d38684.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031076b7aaa5080413b991a35d9b520efd9",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 185,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270104220500",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-04T16:35:00Z",
-          "end_time": "2027-01-04T19:40:00Z",
-          "list_image": "ZeeCineClassicMovie2143031076b7aaa5080413b991a35d9b520efd9.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "rszZeeCineClassicMovie214303115d0766da7c54a0db62853800b8d74c2",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 178,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270105011000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-04T19:40:00Z",
-          "end_time": "2027-01-04T22:38:00Z",
-          "list_image": "rszZeeCineClassicMovie214303115d0766da7c54a0db62853800b8d74c2.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "rszZeeCineClassicMovie2143031520e159bcc4d41388504abeeef7a8d88",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 153,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270105040800",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-04T22:38:00Z",
-          "end_time": "2027-01-05T01:11:00Z",
-          "list_image": "rszZeeCineClassicMovie2143031520e159bcc4d41388504abeeef7a8d88.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "rszZeeCineClassicMovie21430312fc4d0987d524a839f53ec8a50821de6",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 98,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270105064100",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-05T01:11:00Z",
-          "end_time": "2027-01-05T02:49:00Z",
-          "list_image": "rszZeeCineClassicMovie21430312fc4d0987d524a839f53ec8a50821de6.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "rszZeeCineClassicMovie21430313d8581c1c2444f12a8cee4ea9db82864",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 147,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270105081900",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-05T02:49:00Z",
-          "end_time": "2027-01-05T05:16:00Z",
-          "list_image": "rszZeeCineClassicMovie21430313d8581c1c2444f12a8cee4ea9db82864.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "rszZeeCineClassicMovie2143031218346a9da24462ca2b0a3e301b92904",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 180,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270105104600",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-05T05:16:00Z",
-          "end_time": "2027-01-05T08:16:00Z",
-          "list_image": "rszZeeCineClassicMovie2143031218346a9da24462ca2b0a3e301b92904.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "rszZeeCineClassicMovie2143031c6944066159f4ddca06b1510c00e4f79",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 192,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270105134600",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-05T08:16:00Z",
-          "end_time": "2027-01-05T11:28:00Z",
-          "list_image": "rszZeeCineClassicMovie2143031c6944066159f4ddca06b1510c00e4f79.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "rszZeeCineClassicMovie21430311ceb77df152846f7887368d1bc69580f",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 139,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270105165800",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-05T11:28:00Z",
-          "end_time": "2027-01-05T13:47:00Z",
-          "list_image": "rszZeeCineClassicMovie21430311ceb77df152846f7887368d1bc69580f.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "rszZeeCineClassicMovie2143031a92935c39a814a09a30c23011b11f33e",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 186,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270105191700",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-05T13:47:00Z",
-          "end_time": "2027-01-05T16:53:00Z",
-          "list_image": "rszZeeCineClassicMovie2143031a92935c39a814a09a30c23011b11f33e.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "rszZeeCineClassicMovie2143031fd4b361a17f8495e8c4e651b7f5322d2",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 193,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270105222300",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-05T16:53:00Z",
-          "end_time": "2027-01-05T20:06:00Z",
-          "list_image": "rszZeeCineClassicMovie2143031fd4b361a17f8495e8c4e651b7f5322d2.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie21430319439a275bfca4e0186ead0b911daa1ac",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 154,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270106013600",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-05T20:06:00Z",
-          "end_time": "2027-01-05T22:40:00Z",
-          "list_image": "ZeeCineClassicMovie21430319439a275bfca4e0186ead0b911daa1ac.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031078c8f6c8b1e42a48ef207c34972156b",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 110,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270106041000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-05T22:40:00Z",
-          "end_time": "2027-01-06T00:30:00Z",
-          "list_image": "ZeeCineClassicMovie2143031078c8f6c8b1e42a48ef207c34972156b.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie21430315e3a059092aa4c668aa6e5994855b5e6",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 47,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270106060000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-06T00:30:00Z",
-          "end_time": "2027-01-06T01:17:00Z",
-          "list_image": "ZeeCineClassicMovie21430315e3a059092aa4c668aa6e5994855b5e6.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie21430312b8d597bd88e49e7b8dfaf8fe3fd9503",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 107,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270106064700",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-06T01:17:00Z",
-          "end_time": "2027-01-06T03:04:00Z",
-          "list_image": "ZeeCineClassicMovie21430312b8d597bd88e49e7b8dfaf8fe3fd9503.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031075bfc1ec3ac4cc792f6e85a6f2575dc",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 180,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270106083400",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-06T03:04:00Z",
-          "end_time": "2027-01-06T06:04:00Z",
-          "list_image": "ZeeCineClassicMovie2143031075bfc1ec3ac4cc792f6e85a6f2575dc.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie214303111aabef300604b7bb71ee85d979e0055",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 206,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270106113400",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-06T06:04:00Z",
-          "end_time": "2027-01-06T09:30:00Z",
-          "list_image": "ZeeCineClassicMovie214303111aabef300604b7bb71ee85d979e0055.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031a985f9c90f76418c8cfa2ad2919f84dd",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 180,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270106150000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-06T09:30:00Z",
-          "end_time": "2027-01-06T12:30:00Z",
-          "list_image": "ZeeCineClassicMovie2143031a985f9c90f76418c8cfa2ad2919f84dd.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031015310d1830f4295a397fba692b470a1",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 180,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270106180000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-06T12:30:00Z",
-          "end_time": "2027-01-06T15:30:00Z",
-          "list_image": "ZeeCineClassicMovie2143031015310d1830f4295a397fba692b470a1.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        },
-        {
-          "image": {
-            "cover": "",
-            "list": "ZeeCineClassicMovie2143031dda3b5bd637d45f58630162deab8feb8",
-            "in__cover": "",
-            "in__list": ""
-          },
-          "original_title": "Movie",
-          "title": "Movie",
-          "tags": [
-            "Entertainment"
-          ],
-          "duration": 274,
-          "actors": [],
-          "asset_type": 10,
-          "id": "0-10-CHN-987050072-20270106210000",
-          "description": "The name of the movie is yet to be announced by the channel.",
-          "start_time": "2027-01-06T15:30:00Z",
-          "end_time": "2027-01-06T20:04:00Z",
-          "list_image": "ZeeCineClassicMovie2143031dda3b5bd637d45f58630162deab8feb8.jpg",
-          "licensing": {
-            "licensing_periods": []
-          },
-          "channel": {
-            "id": "0-9-9z51072553"
-          },
-          "languages": [
-            "hi"
-          ],
-          "audio_languages": [
-            "hi"
-          ],
-          "genres": [
-            {
-              "id": "Film",
-              "value": "Film"
-            }
-          ]
-        }
-      ]
+      "epg": []
     },
     "0-9-zeebusiness": {
       "meta": {
@@ -577286,7 +575179,3219 @@
           "ar"
         ]
       },
-      "epg": []
+      "epg": [
+        {
+          "image": {
+            "cover": "",
+            "list": "movie74f6efdec8644fe79fb96dfeecf8bd6f",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tu Yaa Main",
+          "title": "Tu Yaa Main",
+          "tags": [
+            "Thriller"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270101003000",
+          "description": "Two content creators' adventure becomes a deadly game of survival, forcing them to navigate both nature's dangers and their own rivalry.",
+          "start_time": "2026-12-31T19:00:00Z",
+          "end_time": "2026-12-31T22:00:00Z",
+          "list_image": "movie74f6efdec8644fe79fb96dfeecf8bd6f.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAlKhaenahAljamilah1987948d68ca25e510447d5bb973cc771f04960",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Al Khaenah Aljamilah",
+          "title": "Al Khaenah Aljamilah",
+          "tags": [
+            "Thriller"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270101033000",
+          "description": "Inspector Ajay Thakur is investigating the murder of Rani Sardesai husband Dhananjay Sardesai and his prime suspect is non other than Rani.",
+          "start_time": "2026-12-31T22:00:00Z",
+          "end_time": "2026-12-31T23:00:00Z",
+          "list_image": "ZeeAflamAlKhaenahAljamilah1987948d68ca25e510447d5bb973cc771f04960.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamTajarraAlaAlHolm2158108d6fada7ef77b4f2f8c0ec459621f26af",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tajarra' Ala Al Holm",
+          "title": "Tajarra' Ala Al Holm",
+          "tags": [
+            "Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270101043000",
+          "description": "A dreamer's pursuit of ambition leads to challenges, sacrifices and self-discovery, revealing the true cost of chasing aspirations.",
+          "start_time": "2026-12-31T23:00:00Z",
+          "end_time": "2027-01-01T00:00:00Z",
+          "list_image": "ZeeAflamTajarraAlaAlHolm2158108d6fada7ef77b4f2f8c0ec459621f26af.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAroosMumbai2101748d5c9e579044a4e0ca34b349ebeb4042a",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Aroos Mumbai",
+          "title": "Aroos Mumbai",
+          "tags": [
+            "Romance",
+            "Drama",
+            "Love Story",
+            "Marriage",
+            "Wedding",
+            "Family",
+            "Relationships",
+            "Mumbai",
+            "Indian Culture",
+            "Family Conflict",
+            "Emotional Conflict Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270101053000",
+          "description": "Wealthy businessman Yash disguises himself as an employee to expose fraud and falls for single mother Neha. When she discovers his identity, her trust is broken and she rejects him.",
+          "start_time": "2027-01-01T00:00:00Z",
+          "end_time": "2027-01-01T01:00:00Z",
+          "list_image": "ZeeAflamAroosMumbai2101748d5c9e579044a4e0ca34b349ebeb4042a.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAlKhaenahAljamilah19879482ebeef34615d4128b0a16416704b9839",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Al Khaenah Aljamilah",
+          "title": "Al Khaenah Aljamilah",
+          "tags": [
+            "Thriller"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270101063000",
+          "description": "Inspector Ajay Thakur is investigating the murder of Rani Sardesai husband Dhananjay Sardesai and his prime suspect is non other than Rani.",
+          "start_time": "2027-01-01T01:00:00Z",
+          "end_time": "2027-01-01T02:00:00Z",
+          "list_image": "ZeeAflamAlKhaenahAljamilah19879482ebeef34615d4128b0a16416704b9839.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamMeantToBe199683528507eedb2cd455288e1fbb42315ba49",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Meant To Be",
+          "title": "Meant To Be",
+          "tags": [
+            "Comedy"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270101073000",
+          "description": "In a small town, childhood sweethearts Bahri and Merve face family feuds and unexpected obstacles as they fight to be together, including house arrest and strict conditions for marriage.",
+          "start_time": "2027-01-01T02:00:00Z",
+          "end_time": "2027-01-01T04:00:00Z",
+          "list_image": "ZeeAflamMeantToBe199683528507eedb2cd455288e1fbb42315ba49.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamKakuda17645770babcacaaf7348138061c42dc7f1b647",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Kakuda",
+          "title": "Kakuda",
+          "tags": [
+            "Comedy",
+            "Horror",
+            "Ghost",
+            "Love",
+            "Romance",
+            "Tradition",
+            "Town trapped in time",
+            "Question superstitionRiteish Deshmukh",
+            "Sonakshi Sinha",
+            "Aasif Khan",
+            "Saqib Saleem",
+            "Ronnie Screwvala"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270101093000",
+          "description": "This horror-comedy film follows a town trapped in time by a curse and 3 of its inhabitants face a ghost that makes them question superstition, tradition and love.",
+          "start_time": "2027-01-01T04:00:00Z",
+          "end_time": "2027-01-01T07:00:00Z",
+          "list_image": "ZeeAflamKakuda17645770babcacaaf7348138061c42dc7f1b647.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAkaashVani1764562711e8d032a56458d8bfbf2e2ae4fcbb1",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Akaash Vani",
+          "title": "Akaash Vani",
+          "tags": [
+            "Study Abroad",
+            "Societal Pressure",
+            "Marriage",
+            "Abuse",
+            "Exploitation",
+            "Reunion",
+            "College",
+            "Past Love",
+            "Romance",
+            "DramaKartik Aaryan",
+            "Nushrat Bharucha",
+            "Fatima Sana Shaikh",
+            "Sunny Singh Nijjar",
+            "Abhishek Pathak"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270101123000",
+          "description": "Akaash and Vani are college friends turned lovers, whose romance faces challenges from tradition and an abusive marriage. Reuniting, Vani finds courage to reclaim her life and happiness.",
+          "start_time": "2027-01-01T07:00:00Z",
+          "end_time": "2027-01-01T10:00:00Z",
+          "list_image": "ZeeAflamAkaashVani1764562711e8d032a56458d8bfbf2e2ae4fcbb1.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamMeantToBe1996835318427e4807648788f8a22d786973327",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Meant To Be",
+          "title": "Meant To Be",
+          "tags": [
+            "Comedy"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270101153000",
+          "description": "In a small town, childhood sweethearts Bahri and Merve face family feuds and unexpected obstacles as they fight to be together, including house arrest and strict conditions for marriage.",
+          "start_time": "2027-01-01T10:00:00Z",
+          "end_time": "2027-01-01T12:00:00Z",
+          "list_image": "ZeeAflamMeantToBe1996835318427e4807648788f8a22d786973327.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamTajarraAlaAlHolm21581081ee4b01b791049079ddb3527662bded8",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tajarra' Ala Al Holm",
+          "title": "Tajarra' Ala Al Holm",
+          "tags": [
+            "Drama"
+          ],
+          "duration": 210,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270101173000",
+          "description": "A dreamer's pursuit of ambition leads to challenges, sacrifices and self-discovery, revealing the true cost of chasing aspirations.",
+          "start_time": "2027-01-01T12:00:00Z",
+          "end_time": "2027-01-01T15:30:00Z",
+          "list_image": "ZeeAflamTajarraAlaAlHolm21581081ee4b01b791049079ddb3527662bded8.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamZeeConnectBilArabiS082049747c65ef6993f1a429db98202ac3edd9e18",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Zee Connect Bil Arabi S08",
+          "title": "Zee Connect Bil Arabi S08",
+          "tags": [
+            "Zee Connect",
+            "Arabic",
+            "Celebrity Interviews",
+            "Entertainment",
+            "Lifestyle",
+            "Arab Celebrities",
+            "Celebrity News",
+            "Pop Culture",
+            "Interviews",
+            "Conversations",
+            "Music",
+            "Movies",
+            "Television Other"
+          ],
+          "duration": 30,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270101210000",
+          "description": "A 30-min locally produced weekly show with 3 segments, highlighting the best in entertainment and what's happening in the Gulf region, presented by Rana Diab",
+          "start_time": "2027-01-01T15:30:00Z",
+          "end_time": "2027-01-01T16:00:00Z",
+          "list_image": "ZeeAflamZeeConnectBilArabiS082049747c65ef6993f1a429db98202ac3edd9e18.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamTadka177773970c893b8c6c3484591ce36c280fdc038",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tadka",
+          "title": "Tadka",
+          "tags": [
+            "Romance",
+            "Comedy",
+            "Middle Aged",
+            "Passionate",
+            "Food",
+            "Drama",
+            "Archaeology",
+            "Love",
+            "Misplaced CallNana Patekar",
+            "Shriya Saran",
+            "Ali Fazal",
+            "Taapsee Pannu",
+            "Sameer Dixit",
+            "Jatish Varma",
+            "Prakash Raj"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270101213000",
+          "description": "A middle aged Gaurishankar is passionate about food and archaeology but it's a misplaced call from Divya that adds the tadka to his life. While love simmers, Aditi and Sidharth's story spices up too.",
+          "start_time": "2027-01-01T16:00:00Z",
+          "end_time": "2027-01-01T19:00:00Z",
+          "list_image": "ZeeAflamTadka177773970c893b8c6c3484591ce36c280fdc038.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamVanvaas19020649f057bb64d9c4a71b3378d557fddadc6",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Vanvaas",
+          "title": "Vanvaas",
+          "tags": [
+            "Family",
+            "Relationships",
+            "Emotional Bonds",
+            "Sacrifice",
+            "Challenges",
+            "Navigate Conflicts",
+            "Life-Changing JourneyNana Patekar",
+            "Utkarsh Sharma",
+            "Simrat Kaur",
+            "Rajpal Yadav",
+            "Anil Sharma",
+            "Suman Sharma"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270102003000",
+          "description": "Deepak, a dementia-stricken father abandoned by his family, who teams up with a thief to reunite and confront societal challenges",
+          "start_time": "2027-01-01T19:00:00Z",
+          "end_time": "2027-01-01T22:00:00Z",
+          "list_image": "ZeeAflamVanvaas19020649f057bb64d9c4a71b3378d557fddadc6.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAlKhaenahAljamilah1987948d781cf1e537d4ffb955a45bbc85d0d15",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Al Khaenah Aljamilah",
+          "title": "Al Khaenah Aljamilah",
+          "tags": [
+            "Thriller"
+          ],
+          "duration": 240,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270102033000",
+          "description": "A dramatic tale exploring love, betrayal, and personal awakening through intense emotional struggles and life-changing experiences.",
+          "start_time": "2027-01-01T22:00:00Z",
+          "end_time": "2027-01-02T02:00:00Z",
+          "list_image": "ZeeAflamAlKhaenahAljamilah1987948d781cf1e537d4ffb955a45bbc85d0d15.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamTadka1777739246dd9ced88546fab3671f200b785532",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tadka",
+          "title": "Tadka",
+          "tags": [
+            "Romance",
+            "Comedy",
+            "Middle Aged",
+            "Passionate",
+            "Food",
+            "Drama",
+            "Archaeology",
+            "Love",
+            "Misplaced CallNana Patekar",
+            "Shriya Saran",
+            "Ali Fazal",
+            "Taapsee Pannu",
+            "Sameer Dixit",
+            "Jatish Varma",
+            "Prakash Raj"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270102073000",
+          "description": "A middle aged Gaurishankar is passionate about food and archaeology but it's a misplaced call from Divya that adds the tadka to his life. While love simmers, Aditi and Sidharth's story spices up too.",
+          "start_time": "2027-01-02T02:00:00Z",
+          "end_time": "2027-01-02T04:00:00Z",
+          "list_image": "ZeeAflamTadka1777739246dd9ced88546fab3671f200b785532.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamVanvaas190206426a660f142c540ab9928b7291928e8a7",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Vanvaas",
+          "title": "Vanvaas",
+          "tags": [
+            "Family",
+            "Relationships",
+            "Emotional Bonds",
+            "Sacrifice",
+            "Challenges",
+            "Navigate Conflicts",
+            "Life-Changing JourneyNana Patekar",
+            "Utkarsh Sharma",
+            "Simrat Kaur",
+            "Rajpal Yadav",
+            "Anil Sharma",
+            "Suman Sharma"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270102093000",
+          "description": "Deepak, a dementia-stricken father abandoned by his family, who teams up with a thief to reunite and confront societal challenges",
+          "start_time": "2027-01-02T04:00:00Z",
+          "end_time": "2027-01-02T07:00:00Z",
+          "list_image": "ZeeAflamVanvaas190206426a660f142c540ab9928b7291928e8a7.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamPhataPosterNiklaHero179727249a7811ce56a4d68967894cafedc0a56",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Phata Poster Nikla Hero",
+          "title": "Phata Poster Nikla Hero",
+          "tags": [
+            "Action Comedy",
+            "Romantic Comedy",
+            "Police",
+            "Crime",
+            "Hero",
+            "Villain",
+            "Undercover",
+            "Mistaken Identity",
+            "Family",
+            "Romance",
+            "Love StoryShahid Kapoor",
+            "Ileana D'Cruz",
+            "Padmini Kolhapure",
+            "Darshan Jariwala",
+            "Ramesh Taurani"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270102123000",
+          "description": "After Vishwas Rao Shahid Kapoor is raised up by his Mother Padmini Kolhapure, who apparently dreams for him to become a Police Inspector. However, he has different plans in mind. Vishwas wants to become a film hero.",
+          "start_time": "2027-01-02T07:00:00Z",
+          "end_time": "2027-01-02T10:00:00Z",
+          "list_image": "ZeeAflamPhataPosterNiklaHero179727249a7811ce56a4d68967894cafedc0a56.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamTadka17777394dbdf9cb13d54705b6335d8047fbcf90",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tadka",
+          "title": "Tadka",
+          "tags": [
+            "Romance",
+            "Comedy",
+            "Middle Aged",
+            "Passionate",
+            "Food",
+            "Drama",
+            "Archaeology",
+            "Love",
+            "Misplaced CallNana Patekar",
+            "Shriya Saran",
+            "Ali Fazal",
+            "Taapsee Pannu",
+            "Sameer Dixit",
+            "Jatish Varma",
+            "Prakash Raj"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270102153000",
+          "description": "A middle aged Gaurishankar is passionate about food and archaeology but it's a misplaced call from Divya that adds the tadka to his life. While love simmers, Aditi and Sidharth's story spices up too.",
+          "start_time": "2027-01-02T10:00:00Z",
+          "end_time": "2027-01-02T12:00:00Z",
+          "list_image": "ZeeAflamTadka17777394dbdf9cb13d54705b6335d8047fbcf90.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAroosMumbai21017486e275bc72bbb42fb8c3fd0331ea38ca6",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Aroos Mumbai",
+          "title": "Aroos Mumbai",
+          "tags": [
+            "Romance",
+            "Drama",
+            "Love Story",
+            "Marriage",
+            "Wedding",
+            "Family",
+            "Relationships",
+            "Mumbai",
+            "Indian Culture",
+            "Family Conflict",
+            "Emotional Conflict Drama"
+          ],
+          "duration": 210,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270102173000",
+          "description": "Wealthy businessman Yash disguises himself as an employee to expose fraud and falls for single mother Neha. When she discovers his identity, her trust is broken and she rejects him.",
+          "start_time": "2027-01-02T12:00:00Z",
+          "end_time": "2027-01-02T15:30:00Z",
+          "list_image": "ZeeAflamAroosMumbai21017486e275bc72bbb42fb8c3fd0331ea38ca6.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamZeeConnectBilArabiS082049747d33aed43ff1a40d18ed0756ae9a5f82d",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Zee Connect Bil Arabi S08",
+          "title": "Zee Connect Bil Arabi S08",
+          "tags": [
+            "Zee Connect",
+            "Arabic",
+            "Celebrity Interviews",
+            "Entertainment",
+            "Lifestyle",
+            "Arab Celebrities",
+            "Celebrity News",
+            "Pop Culture",
+            "Interviews",
+            "Conversations",
+            "Music",
+            "Movies",
+            "Television Other"
+          ],
+          "duration": 30,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270102210000",
+          "description": "A 30-min locally produced weekly show with 3 segments, highlighting the best in entertainment and what's happening in the Gulf region, presented by Rana Diab",
+          "start_time": "2027-01-02T15:30:00Z",
+          "end_time": "2027-01-02T16:00:00Z",
+          "list_image": "ZeeAflamZeeConnectBilArabiS082049747d33aed43ff1a40d18ed0756ae9a5f82d.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamRakshaBandhan1777726f79f9371803c466d94ed3407fdb48aca",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Raksha Bandhan",
+          "title": "Raksha Bandhan",
+          "tags": [
+            "Sibling Bond",
+            "Eldest Brother",
+            "Family Values",
+            "Mother's Promise",
+            "Street Food Seller",
+            "Emotional Drama",
+            "Responsibility",
+            "Indian Family",
+            "Struggles and Sacrifice",
+            "Traditional RootsAkshay Kumar",
+            "Bhumi Pednekar",
+            "Sadia Khateeb",
+            "Seema Pahwa",
+            "Aanand L. Rai",
+            "Alka Hiranandani",
+            "Himanshu Sharma"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270102213000",
+          "description": "Lala Kedarnath, an owner of a family chaat shop, vows to marry off his four sisters well, prioritizing their future over his childhood romance with Sapna.",
+          "start_time": "2027-01-02T16:00:00Z",
+          "end_time": "2027-01-02T19:00:00Z",
+          "list_image": "ZeeAflamRakshaBandhan1777726f79f9371803c466d94ed3407fdb48aca.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamRashtraKavachOM1818980a201c8865322422880775d53d354354f",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Rashtra Kavach OM",
+          "title": "Rashtra Kavach OM",
+          "tags": [
+            "Action",
+            "Thriller",
+            "Patriotism",
+            "Amnesia",
+            "Commando",
+            "Missile Shield",
+            "Terrorists",
+            "BollywoodAditya Roy Kapur",
+            "Sanjana Sanghi",
+            "Prakash Raj",
+            "Jackie Shroff",
+            "Ashutosh Rana",
+            "Zee Studios",
+            "Ahmed Khan",
+            "Shaira Khan"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270103003000",
+          "description": "Om, a special forces para commando officer, is on a mission to save the nation from terrorists. As he fights the challenges the mission presents, he learns a shocking truth about his life",
+          "start_time": "2027-01-02T19:00:00Z",
+          "end_time": "2027-01-02T22:00:00Z",
+          "list_image": "ZeeAflamRashtraKavachOM1818980a201c8865322422880775d53d354354f.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAlKhaenahAljamilah1987948be8c96c3eee5476e877cdd0b1d020753",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Al Khaenah Aljamilah",
+          "title": "Al Khaenah Aljamilah",
+          "tags": [
+            "Thriller"
+          ],
+          "duration": 240,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270103033000",
+          "description": "Inspector Ajay Thakur is investigating the murder of Rani Sardesai husband Dhananjay Sardesai and his prime suspect is non other than Rani.",
+          "start_time": "2027-01-02T22:00:00Z",
+          "end_time": "2027-01-03T02:00:00Z",
+          "list_image": "ZeeAflamAlKhaenahAljamilah1987948be8c96c3eee5476e877cdd0b1d020753.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamRakshaBandhan17777263889f8c050a5498dbc755cc1256a651f",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Raksha Bandhan",
+          "title": "Raksha Bandhan",
+          "tags": [
+            "Sibling Bond",
+            "Eldest Brother",
+            "Family Values",
+            "Mother's Promise",
+            "Street Food Seller",
+            "Emotional Drama",
+            "Responsibility",
+            "Indian Family",
+            "Struggles and Sacrifice",
+            "Traditional RootsAkshay Kumar",
+            "Bhumi Pednekar",
+            "Sadia Khateeb",
+            "Seema Pahwa",
+            "Aanand L. Rai",
+            "Alka Hiranandani",
+            "Himanshu Sharma"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270103073000",
+          "description": "Lala Kedarnath, an owner of a family chaat shop, vows to marry off his four sisters well, prioritizing their future over his childhood romance with Sapna.",
+          "start_time": "2027-01-03T02:00:00Z",
+          "end_time": "2027-01-03T04:00:00Z",
+          "list_image": "ZeeAflamRakshaBandhan17777263889f8c050a5498dbc755cc1256a651f.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamRashtraKavachOM18189808ddfc517a80a4a03b1017ea6792e70e0",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Rashtra Kavach OM",
+          "title": "Rashtra Kavach OM",
+          "tags": [
+            "Action",
+            "Thriller",
+            "Patriotism",
+            "Amnesia",
+            "Commando",
+            "Missile Shield",
+            "Terrorists",
+            "BollywoodAditya Roy Kapur",
+            "Sanjana Sanghi",
+            "Prakash Raj",
+            "Jackie Shroff",
+            "Ashutosh Rana",
+            "Zee Studios",
+            "Ahmed Khan",
+            "Shaira Khan"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270103093000",
+          "description": "Om, a special forces para commando officer, is on a mission to save the nation from terrorists. As he fights the challenges the mission presents, he learns a shocking truth about his life",
+          "start_time": "2027-01-03T04:00:00Z",
+          "end_time": "2027-01-03T07:00:00Z",
+          "list_image": "ZeeAflamRashtraKavachOM18189808ddfc517a80a4a03b1017ea6792e70e0.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamRaanjhanaa179428080fae569e57c4c0e902ece4547e22ece",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Raanjhanaa",
+          "title": "Raanjhanaa",
+          "tags": [
+            "Unrequited Love",
+            "Childhood Sweethearts",
+            "Student Politics",
+            "Varanasi Ghats",
+            "Interfaith Romance",
+            "Obsessive Lover",
+            "Tragic Romance",
+            "Political Activism",
+            "Heartbreak Redemption",
+            "Self SacrificeDhanush",
+            "Sonam Kapoor",
+            "Abhay Deol",
+            "Swara Bhaskar",
+            "Mohammed Zeeshan Ayyub",
+            "Krishika Lulla"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270103123000",
+          "description": "Kundan, the son of a Hindu pundit, discovers that his childhood sweetheart Zoya loves city-bred Akram and wants to marry him. However, he persistently seeks to win her heart.",
+          "start_time": "2027-01-03T07:00:00Z",
+          "end_time": "2027-01-03T10:00:00Z",
+          "list_image": "ZeeAflamRaanjhanaa179428080fae569e57c4c0e902ece4547e22ece.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamRakshaBandhan1777726d508307559914f058ad4ed36f4094f83",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Raksha Bandhan",
+          "title": "Raksha Bandhan",
+          "tags": [
+            "Sibling Bond",
+            "Eldest Brother",
+            "Family Values",
+            "Mother's Promise",
+            "Street Food Seller",
+            "Emotional Drama",
+            "Responsibility",
+            "Indian Family",
+            "Struggles and Sacrifice",
+            "Traditional RootsAkshay Kumar",
+            "Bhumi Pednekar",
+            "Sadia Khateeb",
+            "Seema Pahwa",
+            "Aanand L. Rai",
+            "Alka Hiranandani",
+            "Himanshu Sharma"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270103153000",
+          "description": "Lala Kedarnath, an owner of a family chaat shop, vows to marry off his four sisters well, prioritizing their future over his childhood romance with Sapna.",
+          "start_time": "2027-01-03T10:00:00Z",
+          "end_time": "2027-01-03T12:00:00Z",
+          "list_image": "ZeeAflamRakshaBandhan1777726d508307559914f058ad4ed36f4094f83.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflam20Robot1844491cdca98aa347c4e6ab60b806563c20007",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "2.0 Robot",
+          "title": "2.0 Robot",
+          "tags": [
+            "Action"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270103173000",
+          "description": "A scientist revives his robot to battle a mysterious force threatening humanity, blending technology and action in a gripping tale about the cost of modern communication.",
+          "start_time": "2027-01-03T12:00:00Z",
+          "end_time": "2027-01-03T15:00:00Z",
+          "list_image": "ZeeAflam20Robot1844491cdca98aa347c4e6ab60b806563c20007.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamTajarraAlaAlHolm2158108ef1414e81aee43c48710ae9485439a0d",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tajarra' Ala Al Holm",
+          "title": "Tajarra' Ala Al Holm",
+          "tags": [
+            "Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270103203000",
+          "description": "A dreamer's pursuit of ambition leads to challenges, sacrifices and self-discovery, revealing the true cost of chasing aspirations.",
+          "start_time": "2027-01-03T15:00:00Z",
+          "end_time": "2027-01-03T16:00:00Z",
+          "list_image": "ZeeAflamTajarraAlaAlHolm2158108ef1414e81aee43c48710ae9485439a0d.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAroosMumbai2101748fe7f611212054de9bd33c5386f2b1a86",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Aroos Mumbai",
+          "title": "Aroos Mumbai",
+          "tags": [
+            "Romance",
+            "Drama",
+            "Love Story",
+            "Marriage",
+            "Wedding",
+            "Family",
+            "Relationships",
+            "Mumbai",
+            "Indian Culture",
+            "Family Conflict",
+            "Emotional Conflict Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270103213000",
+          "description": "Wealthy businessman Yash disguises himself as an employee to expose fraud and falls for single mother Neha. When she discovers his identity, her trust is broken and she rejects him.",
+          "start_time": "2027-01-03T16:00:00Z",
+          "end_time": "2027-01-03T17:00:00Z",
+          "list_image": "ZeeAflamAroosMumbai2101748fe7f611212054de9bd33c5386f2b1a86.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamFairyTale19741234a807be4e2144d70a744f1bb333f3cb0",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Fairy Tale",
+          "title": "Fairy Tale",
+          "tags": [
+            "Comedy"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270103223000",
+          "description": "Malik and Beisan are in love with each other. Beisan, suffers from a disease. Malik, has problems with his father. But Beisan disease will bring these people closer",
+          "start_time": "2027-01-03T17:00:00Z",
+          "end_time": "2027-01-03T19:00:00Z",
+          "list_image": "ZeeAflamFairyTale19741234a807be4e2144d70a744f1bb333f3cb0.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamSinghamAgain1865736c67f785c9bf94f7ab42b49175426ba35",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Singham Again",
+          "title": "Singham Again",
+          "tags": [
+            "Action"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270104003000",
+          "description": "Singham leads Shiva squad chasing Omar Hafiz's revenge; lakh danger Lanka's plotting escalates, kidnapping Avni, forcing a heroic rescue by Singham, Sooryavanshi, and Simmba.",
+          "start_time": "2027-01-03T19:00:00Z",
+          "end_time": "2027-01-03T22:00:00Z",
+          "list_image": "ZeeAflamSinghamAgain1865736c67f785c9bf94f7ab42b49175426ba35.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAlKhaenahAljamilah19879484bbeef53439642f3a0d47747c8c14e18",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Al Khaenah Aljamilah",
+          "title": "Al Khaenah Aljamilah",
+          "tags": [
+            "Thriller"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270104033000",
+          "description": "Inspector Ajay Thakur is investigating the murder of Rani Sardesai husband Dhananjay Sardesai and his prime suspect is non other than Rani.",
+          "start_time": "2027-01-03T22:00:00Z",
+          "end_time": "2027-01-03T23:00:00Z",
+          "list_image": "ZeeAflamAlKhaenahAljamilah19879484bbeef53439642f3a0d47747c8c14e18.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamTajarraAlaAlHolm215810875d7b20a18a0458ba24ebb83a4bc5403",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tajarra' Ala Al Holm",
+          "title": "Tajarra' Ala Al Holm",
+          "tags": [
+            "Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270104043000",
+          "description": "A dreamer's pursuit of ambition leads to challenges, sacrifices and self-discovery, revealing the true cost of chasing aspirations.",
+          "start_time": "2027-01-03T23:00:00Z",
+          "end_time": "2027-01-04T00:00:00Z",
+          "list_image": "ZeeAflamTajarraAlaAlHolm215810875d7b20a18a0458ba24ebb83a4bc5403.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAroosMumbai2101748ebcf80dea60e4f4385fceed203ed1ba5",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Aroos Mumbai",
+          "title": "Aroos Mumbai",
+          "tags": [
+            "Romance",
+            "Drama",
+            "Love Story",
+            "Marriage",
+            "Wedding",
+            "Family",
+            "Relationships",
+            "Mumbai",
+            "Indian Culture",
+            "Family Conflict",
+            "Emotional Conflict Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270104053000",
+          "description": "Wealthy businessman Yash disguises himself as an employee to expose fraud and falls for single mother Neha. When she discovers his identity, her trust is broken and she rejects him.",
+          "start_time": "2027-01-04T00:00:00Z",
+          "end_time": "2027-01-04T01:00:00Z",
+          "list_image": "ZeeAflamAroosMumbai2101748ebcf80dea60e4f4385fceed203ed1ba5.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAlKhaenahAljamilah1987948a319a384c9994cd89446e01b87296b1e",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Al Khaenah Aljamilah",
+          "title": "Al Khaenah Aljamilah",
+          "tags": [
+            "Thriller"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270104063000",
+          "description": "Inspector Ajay Thakur is investigating the murder of Rani Sardesai husband Dhananjay Sardesai and his prime suspect is non other than Rani.",
+          "start_time": "2027-01-04T01:00:00Z",
+          "end_time": "2027-01-04T02:00:00Z",
+          "list_image": "ZeeAflamAlKhaenahAljamilah1987948a319a384c9994cd89446e01b87296b1e.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamFairyTale1974123afe21f1576e94ee589b75652dc58d6aa",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Fairy Tale",
+          "title": "Fairy Tale",
+          "tags": [
+            "Comedy"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270104073000",
+          "description": "Malik and Beisan are in love with each other. Beisan, suffers from a disease. Malik, has problems with his father. But Beisan disease will bring these people closer",
+          "start_time": "2027-01-04T02:00:00Z",
+          "end_time": "2027-01-04T04:00:00Z",
+          "list_image": "ZeeAflamFairyTale1974123afe21f1576e94ee589b75652dc58d6aa.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamSinghamAgain1865736e91f9ca54a1041f48944a067a48227ee",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Singham Again",
+          "title": "Singham Again",
+          "tags": [
+            "Action"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270104093000",
+          "description": "Singham leads Shiva squad chasing Omar Hafiz's revenge; lakh danger Lanka's plotting escalates, kidnapping Avni, forcing a heroic rescue by Singham, Sooryavanshi, and Simmba.",
+          "start_time": "2027-01-04T04:00:00Z",
+          "end_time": "2027-01-04T07:00:00Z",
+          "list_image": "ZeeAflamSinghamAgain1865736e91f9ca54a1041f48944a067a48227ee.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamCommandoAOneManArmy18189616a2d04afc55443e2ae1eeb5aee16efd7",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Commando - A One Man Army",
+          "title": "Commando - A One Man Army",
+          "tags": [
+            "martial arts",
+            "one-man army",
+            "indian army",
+            "para commando",
+            "forced marriage",
+            "prison escape",
+            "hand-to-hand combat",
+            "jungle chase",
+            "corrupt politician",
+            "rogue soldier",
+            "kalarippayattu stunts",
+            "survival thrillerVidyut Jamwal",
+            "Pooja Chopra",
+            "Jaideep Ahlawat",
+            "Vipul Amrutlal Shah"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270104123000",
+          "description": "Karan Dogra, an Indian commando, lands in China due to a plane crash. But Indian government term him as a terrorist.",
+          "start_time": "2027-01-04T07:00:00Z",
+          "end_time": "2027-01-04T10:00:00Z",
+          "list_image": "ZeeAflamCommandoAOneManArmy18189616a2d04afc55443e2ae1eeb5aee16efd7.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamFairyTale19741234a3f90cf50db49e7a2431c79ec08297e",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Fairy Tale",
+          "title": "Fairy Tale",
+          "tags": [
+            "Comedy"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270104153000",
+          "description": "Malik and Beisan are in love with each other. Beisan, suffers from a disease. Malik, has problems with his father. But Beisan disease will bring these people closer",
+          "start_time": "2027-01-04T10:00:00Z",
+          "end_time": "2027-01-04T12:00:00Z",
+          "list_image": "ZeeAflamFairyTale19741234a3f90cf50db49e7a2431c79ec08297e.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamSonchiriya1737569f4f742656e634507a7799775623e30ab",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Sonchiriya",
+          "title": "Sonchiriya",
+          "tags": [
+            "dacoits",
+            "betrayal",
+            "escape",
+            "family",
+            "chase",
+            "survivalSushant Singh Rajput",
+            "Bhumi Pednekar",
+            "Ashutosh Rana",
+            "Manoj Bajpayee",
+            "Ronnie Screwvala"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270104173000",
+          "description": "Set in the Chambal valley, the film follows the story of a legion of dreaded, warring dacoits who once terrorized the Indian heartlands.",
+          "start_time": "2027-01-04T12:00:00Z",
+          "end_time": "2027-01-04T15:00:00Z",
+          "list_image": "ZeeAflamSonchiriya1737569f4f742656e634507a7799775623e30ab.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamTajarraAlaAlHolm215810833b8091894934031ae33d580f5b9dbab",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tajarra' Ala Al Holm",
+          "title": "Tajarra' Ala Al Holm",
+          "tags": [
+            "Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270104203000",
+          "description": "A dreamer's pursuit of ambition leads to challenges, sacrifices and self-discovery, revealing the true cost of chasing aspirations.",
+          "start_time": "2027-01-04T15:00:00Z",
+          "end_time": "2027-01-04T16:00:00Z",
+          "list_image": "ZeeAflamTajarraAlaAlHolm215810833b8091894934031ae33d580f5b9dbab.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAroosMumbai2101748fa99d8e122724048b26567ab8863f7ab",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Aroos Mumbai",
+          "title": "Aroos Mumbai",
+          "tags": [
+            "Romance",
+            "Drama",
+            "Love Story",
+            "Marriage",
+            "Wedding",
+            "Family",
+            "Relationships",
+            "Mumbai",
+            "Indian Culture",
+            "Family Conflict",
+            "Emotional Conflict Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270104213000",
+          "description": "Wealthy businessman Yash disguises himself as an employee to expose fraud and falls for single mother Neha. When she discovers his identity, her trust is broken and she rejects him.",
+          "start_time": "2027-01-04T16:00:00Z",
+          "end_time": "2027-01-04T17:00:00Z",
+          "list_image": "ZeeAflamAroosMumbai2101748fa99d8e122724048b26567ab8863f7ab.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamCrashInLove1957313a6ce5d7c34e14524b7bd6a3abd1afe00",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Crash In Love",
+          "title": "Crash In Love",
+          "tags": [
+            "Romance",
+            "Comedy",
+            "Drama",
+            "Love Story",
+            "Unexpected Meeting",
+            "Chance Encounter",
+            "Attraction",
+            "Relationships",
+            "Young Adults",
+            "MisunderstandingOzgurcan Cevik",
+            "Basak Parlak",
+            "Cezmi Baskin",
+            "Tarik Papuççuoglu",
+            "Ersen Mercan"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270104223000",
+          "description": "Sevkat Yerimdar, with his most prominent features of being ill-tempered and nosy",
+          "start_time": "2027-01-04T17:00:00Z",
+          "end_time": "2027-01-04T19:00:00Z",
+          "list_image": "ZeeAflamCrashInLove1957313a6ce5d7c34e14524b7bd6a3abd1afe00.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamJawan1764581fa948a72b1ab4aa68071cf7d82ea48cf",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Jawan",
+          "title": "Jawan",
+          "tags": [
+            "Prison",
+            "Warden",
+            "Inmates",
+            "Outrageous Crimes",
+            "Corruption",
+            "Injustice",
+            "Revelation",
+            "Redemption",
+            "Unexpected Reunion",
+            "Justice",
+            "Drama",
+            "Thriller",
+            "Action.Shah Rukh Khan",
+            "Nayanthara",
+            "Vijay Sethupathi",
+            "Deepika Padukone",
+            "Gauri Khan"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270105003000",
+          "description": "Prison officer Azad, secretly a vigilante, aims to clear his dad's name and fulfill a promise to his mom, fighting for justice.",
+          "start_time": "2027-01-04T19:00:00Z",
+          "end_time": "2027-01-04T22:00:00Z",
+          "list_image": "ZeeAflamJawan1764581fa948a72b1ab4aa68071cf7d82ea48cf.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAlKhaenahAljamilah19879480f3a4faff45542a4adf3ebecdd7f6971",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Al Khaenah Aljamilah",
+          "title": "Al Khaenah Aljamilah",
+          "tags": [
+            "Thriller"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270105033000",
+          "description": "Inspector Ajay Thakur is investigating the murder of Rani Sardesai husband Dhananjay Sardesai and his prime suspect is non other than Rani.",
+          "start_time": "2027-01-04T22:00:00Z",
+          "end_time": "2027-01-04T23:00:00Z",
+          "list_image": "ZeeAflamAlKhaenahAljamilah19879480f3a4faff45542a4adf3ebecdd7f6971.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamTajarraAlaAlHolm215810872162a3eb35d42e2a0d9f6881aa30ca0",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tajarra' Ala Al Holm",
+          "title": "Tajarra' Ala Al Holm",
+          "tags": [
+            "Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270105043000",
+          "description": "A dreamer's pursuit of ambition leads to challenges, sacrifices and self-discovery, revealing the true cost of chasing aspirations.",
+          "start_time": "2027-01-04T23:00:00Z",
+          "end_time": "2027-01-05T00:00:00Z",
+          "list_image": "ZeeAflamTajarraAlaAlHolm215810872162a3eb35d42e2a0d9f6881aa30ca0.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAroosMumbai2101748f23c3dd36bbf41a79fa50973647e1974",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Aroos Mumbai",
+          "title": "Aroos Mumbai",
+          "tags": [
+            "Romance",
+            "Drama",
+            "Love Story",
+            "Marriage",
+            "Wedding",
+            "Family",
+            "Relationships",
+            "Mumbai",
+            "Indian Culture",
+            "Family Conflict",
+            "Emotional Conflict Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270105053000",
+          "description": "Wealthy businessman Yash disguises himself as an employee to expose fraud and falls for single mother Neha. When she discovers his identity, her trust is broken and she rejects him.",
+          "start_time": "2027-01-05T00:00:00Z",
+          "end_time": "2027-01-05T01:00:00Z",
+          "list_image": "ZeeAflamAroosMumbai2101748f23c3dd36bbf41a79fa50973647e1974.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAlKhaenahAljamilah1987948db3cedb4c86e442fa48a78b3df6af5c7",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Al Khaenah Aljamilah",
+          "title": "Al Khaenah Aljamilah",
+          "tags": [
+            "Thriller"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270105063000",
+          "description": "Inspector Ajay Thakur is investigating the murder of Rani Sardesai husband Dhananjay Sardesai and his prime suspect is non other than Rani.",
+          "start_time": "2027-01-05T01:00:00Z",
+          "end_time": "2027-01-05T02:00:00Z",
+          "list_image": "ZeeAflamAlKhaenahAljamilah1987948db3cedb4c86e442fa48a78b3df6af5c7.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamCrashInLove19573133e0e86df719142da8cdc0d13bd868015",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Crash In Love",
+          "title": "Crash In Love",
+          "tags": [
+            "Romance",
+            "Comedy",
+            "Drama",
+            "Love Story",
+            "Unexpected Meeting",
+            "Chance Encounter",
+            "Attraction",
+            "Relationships",
+            "Young Adults",
+            "MisunderstandingOzgurcan Cevik",
+            "Basak Parlak",
+            "Cezmi Baskin",
+            "Tarik Papuççuoglu",
+            "Ersen Mercan"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270105073000",
+          "description": "Sevkat Yerimdar, with his most prominent features of being ill-tempered and nosy",
+          "start_time": "2027-01-05T02:00:00Z",
+          "end_time": "2027-01-05T04:00:00Z",
+          "list_image": "ZeeAflamCrashInLove19573133e0e86df719142da8cdc0d13bd868015.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamJawan1764581443c7723857e45899cf27c2f4269d60f",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Jawan",
+          "title": "Jawan",
+          "tags": [
+            "Prison",
+            "Warden",
+            "Inmates",
+            "Outrageous Crimes",
+            "Corruption",
+            "Injustice",
+            "Revelation",
+            "Redemption",
+            "Unexpected Reunion",
+            "Justice",
+            "Drama",
+            "Thriller",
+            "Action.Shah Rukh Khan",
+            "Nayanthara",
+            "Vijay Sethupathi",
+            "Deepika Padukone",
+            "Gauri Khan"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270105093000",
+          "description": "Prison officer Azad, secretly a vigilante, aims to clear his dad's name and fulfill a promise to his mom, fighting for justice.",
+          "start_time": "2027-01-05T04:00:00Z",
+          "end_time": "2027-01-05T07:00:00Z",
+          "list_image": "ZeeAflamJawan1764581443c7723857e45899cf27c2f4269d60f.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamTamanchey176462631e9973497364b1c853aee8980d30f8b",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tamanchey",
+          "title": "Tamanchey",
+          "tags": [
+            "Criminal",
+            "Police",
+            "Boyfriend",
+            "Crime",
+            "Romance",
+            "Gangster's girlfriend",
+            "Gangster",
+            "Madly in love. Richa Chadda",
+            "Nikhil Dwivedi",
+            "Damandeep Singh",
+            "Vijay Pande",
+            "Suryaveer Singh Bhullar"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270105123000",
+          "description": "An aggressive, passionate acidic love story between two criminals whilst on the run from the law.",
+          "start_time": "2027-01-05T07:00:00Z",
+          "end_time": "2027-01-05T10:00:00Z",
+          "list_image": "ZeeAflamTamanchey176462631e9973497364b1c853aee8980d30f8b.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamCrashInLove1957313cc577f027a7e4618bc000b98e720b542",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Crash In Love",
+          "title": "Crash In Love",
+          "tags": [
+            "Romance",
+            "Comedy",
+            "Drama",
+            "Love Story",
+            "Unexpected Meeting",
+            "Chance Encounter",
+            "Attraction",
+            "Relationships",
+            "Young Adults",
+            "MisunderstandingOzgurcan Cevik",
+            "Basak Parlak",
+            "Cezmi Baskin",
+            "Tarik Papuççuoglu",
+            "Ersen Mercan"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270105153000",
+          "description": "Sevkat Yerimdar, with his most prominent features of being ill-tempered and nosy",
+          "start_time": "2027-01-05T10:00:00Z",
+          "end_time": "2027-01-05T12:00:00Z",
+          "list_image": "ZeeAflamCrashInLove1957313cc577f027a7e4618bc000b98e720b542.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamKartikCallingKartik1974140601cc1f7cfa446bcbacbd16b7443588c",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Kartik Calling Kartik",
+          "title": "Kartik Calling Kartik",
+          "tags": [
+            "Thriller"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270105173000",
+          "description": "A much abused loner achieves success, and even wins the heart of his gorgeous co-worker, after getting early morning mysterious phone calls from someone.",
+          "start_time": "2027-01-05T12:00:00Z",
+          "end_time": "2027-01-05T15:00:00Z",
+          "list_image": "ZeeAflamKartikCallingKartik1974140601cc1f7cfa446bcbacbd16b7443588c.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamTajarraAlaAlHolm2158108cd7d22b65284406d9e6a5c75210d919a",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tajarra' Ala Al Holm",
+          "title": "Tajarra' Ala Al Holm",
+          "tags": [
+            "Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270105203000",
+          "description": "A dreamer's pursuit of ambition leads to challenges, sacrifices and self-discovery, revealing the true cost of chasing aspirations.",
+          "start_time": "2027-01-05T15:00:00Z",
+          "end_time": "2027-01-05T16:00:00Z",
+          "list_image": "ZeeAflamTajarraAlaAlHolm2158108cd7d22b65284406d9e6a5c75210d919a.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAroosMumbai2101748ba62f14313e44b808d737384b0fe66e9",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Aroos Mumbai",
+          "title": "Aroos Mumbai",
+          "tags": [
+            "Romance",
+            "Drama",
+            "Love Story",
+            "Marriage",
+            "Wedding",
+            "Family",
+            "Relationships",
+            "Mumbai",
+            "Indian Culture",
+            "Family Conflict",
+            "Emotional Conflict Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270105213000",
+          "description": "Wealthy businessman Yash disguises himself as an employee to expose fraud and falls for single mother Neha. When she discovers his identity, her trust is broken and she rejects him.",
+          "start_time": "2027-01-05T16:00:00Z",
+          "end_time": "2027-01-05T17:00:00Z",
+          "list_image": "ZeeAflamAroosMumbai2101748ba62f14313e44b808d737384b0fe66e9.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamThereIsALonelinessInIt1932293571f6c7a45c04f42a4ef0349b7e4b5b3",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "There Is A Loneliness In It",
+          "title": "There Is A Loneliness In It",
+          "tags": [
+            "Romance",
+            "Drama",
+            "Comedy",
+            "Love Story",
+            "Relationships",
+            "Friendship",
+            "Young Adults",
+            "Emotional Conflict",
+            "Personal Struggle",
+            "Family",
+            "Life Choices",
+            "Self-DiscoveryOzgu Namal",
+            "Engin Altan Duzyatan",
+            "Emin Gursoy",
+            "Gaye Gursel",
+            "Umit Erdim",
+            "Murat Akdilek",
+            "Buket Arikan Akbaba"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270105223000",
+          "description": "Mehmet, who played in a rock band a few years ago, is a lonely man who divorced his wife and left music. The only thing that connects him to life is Ezgi, the daughter he can see a day a week.",
+          "start_time": "2027-01-05T17:00:00Z",
+          "end_time": "2027-01-05T19:00:00Z",
+          "list_image": "ZeeAflamThereIsALonelinessInIt1932293571f6c7a45c04f42a4ef0349b7e4b5b3.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamKalki2898Ad19322853a217d30b2994e27832e1762dd7af5f2",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Kalki 2898 Ad",
+          "title": "Kalki 2898 Ad",
+          "tags": [
+            "Sci - Fi"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270106003000",
+          "description": "In 2898 AD, a dystopian world struggles under tyranny as a brave protector safeguards a child destined to become the savior who could restore hope and life.",
+          "start_time": "2027-01-05T19:00:00Z",
+          "end_time": "2027-01-05T22:00:00Z",
+          "list_image": "ZeeAflamKalki2898Ad19322853a217d30b2994e27832e1762dd7af5f2.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAlKhaenahAljamilah1987948db2e807bc1ae492a82495ca0e4be11c7",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Al Khaenah Aljamilah",
+          "title": "Al Khaenah Aljamilah",
+          "tags": [
+            "Thriller"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270106033000",
+          "description": "Inspector Ajay Thakur is investigating the murder of Rani Sardesai husband Dhananjay Sardesai and his prime suspect is non other than Rani.",
+          "start_time": "2027-01-05T22:00:00Z",
+          "end_time": "2027-01-05T23:00:00Z",
+          "list_image": "ZeeAflamAlKhaenahAljamilah1987948db2e807bc1ae492a82495ca0e4be11c7.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamTajarraAlaAlHolm215810830e75089f9764778964545160bb6dd47",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tajarra' Ala Al Holm",
+          "title": "Tajarra' Ala Al Holm",
+          "tags": [
+            "Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270106043000",
+          "description": "A dreamer's pursuit of ambition leads to challenges, sacrifices and self-discovery, revealing the true cost of chasing aspirations.",
+          "start_time": "2027-01-05T23:00:00Z",
+          "end_time": "2027-01-06T00:00:00Z",
+          "list_image": "ZeeAflamTajarraAlaAlHolm215810830e75089f9764778964545160bb6dd47.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAroosMumbai210174850814f09a5284cc5a5449dd9ddc721b8",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Aroos Mumbai",
+          "title": "Aroos Mumbai",
+          "tags": [
+            "Romance",
+            "Drama",
+            "Love Story",
+            "Marriage",
+            "Wedding",
+            "Family",
+            "Relationships",
+            "Mumbai",
+            "Indian Culture",
+            "Family Conflict",
+            "Emotional Conflict Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270106053000",
+          "description": "Wealthy businessman Yash disguises himself as an employee to expose fraud and falls for single mother Neha. When she discovers his identity, her trust is broken and she rejects him.",
+          "start_time": "2027-01-06T00:00:00Z",
+          "end_time": "2027-01-06T01:00:00Z",
+          "list_image": "ZeeAflamAroosMumbai210174850814f09a5284cc5a5449dd9ddc721b8.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAlKhaenahAljamilah198794816211fb41cc34bb38aa06f91a962fc14",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Al Khaenah Aljamilah",
+          "title": "Al Khaenah Aljamilah",
+          "tags": [
+            "Thriller"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270106063000",
+          "description": "Inspector Ajay Thakur is investigating the murder of Rani Sardesai husband Dhananjay Sardesai and his prime suspect is non other than Rani.",
+          "start_time": "2027-01-06T01:00:00Z",
+          "end_time": "2027-01-06T02:00:00Z",
+          "list_image": "ZeeAflamAlKhaenahAljamilah198794816211fb41cc34bb38aa06f91a962fc14.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamThereIsALonelinessInIt19322939b447cba58b24013a9f91938091aeafa",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "There Is A Loneliness In It",
+          "title": "There Is A Loneliness In It",
+          "tags": [
+            "Romance",
+            "Drama",
+            "Comedy",
+            "Love Story",
+            "Relationships",
+            "Friendship",
+            "Young Adults",
+            "Emotional Conflict",
+            "Personal Struggle",
+            "Family",
+            "Life Choices",
+            "Self-DiscoveryOzgu Namal",
+            "Engin Altan Duzyatan",
+            "Emin Gursoy",
+            "Gaye Gursel",
+            "Umit Erdim",
+            "Murat Akdilek",
+            "Buket Arikan Akbaba"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270106073000",
+          "description": "Mehmet, who played in a rock band a few years ago, is a lonely man who divorced his wife and left music. The only thing that connects him to life is Ezgi, the daughter he can see a day a week.",
+          "start_time": "2027-01-06T02:00:00Z",
+          "end_time": "2027-01-06T04:00:00Z",
+          "list_image": "ZeeAflamThereIsALonelinessInIt19322939b447cba58b24013a9f91938091aeafa.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamKalki2898Ad1932285265959ab1eeb4ad388888d5efadc6275",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Kalki 2898 Ad",
+          "title": "Kalki 2898 Ad",
+          "tags": [
+            "Sci - Fi"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270106093000",
+          "description": "In 2898 AD, a dystopian world struggles under tyranny as a brave protector safeguards a child destined to become the savior who could restore hope and life.",
+          "start_time": "2027-01-06T04:00:00Z",
+          "end_time": "2027-01-06T07:00:00Z",
+          "list_image": "ZeeAflamKalki2898Ad1932285265959ab1eeb4ad388888d5efadc6275.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAatmaFeelItAroundYou179721153a10620597f41189bed5b3586f2dadf",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Aatma - Feel It Around You",
+          "title": "Aatma - Feel It Around You",
+          "tags": [
+            "Supernatural",
+            "Revenge",
+            "Haunting",
+            "Afterlife",
+            "Ghost",
+            "Tragedy",
+            "Paranormal",
+            "Drama",
+            "HorrorBipasha Basu",
+            "Nawazuddin Siddiqui",
+            "Kumar Mangat Pathak",
+            "Abhishek Pathak"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270106123000",
+          "description": "A single mother fights against the supernatural in order to hold on to her daughter.",
+          "start_time": "2027-01-06T07:00:00Z",
+          "end_time": "2027-01-06T10:00:00Z",
+          "list_image": "ZeeAflamAatmaFeelItAroundYou179721153a10620597f41189bed5b3586f2dadf.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamThereIsALonelinessInIt1932293c561215a8e75471ba85ebfa4addb244b",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "There Is A Loneliness In It",
+          "title": "There Is A Loneliness In It",
+          "tags": [
+            "Romance",
+            "Drama",
+            "Comedy",
+            "Love Story",
+            "Relationships",
+            "Friendship",
+            "Young Adults",
+            "Emotional Conflict",
+            "Personal Struggle",
+            "Family",
+            "Life Choices",
+            "Self-DiscoveryOzgu Namal",
+            "Engin Altan Duzyatan",
+            "Emin Gursoy",
+            "Gaye Gursel",
+            "Umit Erdim",
+            "Murat Akdilek",
+            "Buket Arikan Akbaba"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270106153000",
+          "description": "Mehmet, who played in a rock band a few years ago, is a lonely man who divorced his wife and left music. The only thing that connects him to life is Ezgi, the daughter he can see a day a week.",
+          "start_time": "2027-01-06T10:00:00Z",
+          "end_time": "2027-01-06T12:00:00Z",
+          "list_image": "ZeeAflamThereIsALonelinessInIt1932293c561215a8e75471ba85ebfa4addb244b.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamKesari1737550ab7b1657ecbb4c2aac664a4658dcf2e1",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Kesari",
+          "title": "Kesari",
+          "tags": [
+            "Battle of Saragarhi",
+            "Sikh soldiers",
+            "British Indian Army",
+            "historic war",
+            "Havildar Ishar Singh",
+            "last stand",
+            "military battle",
+            "Indian history",
+            "martyrdom",
+            "frontier fortAkshay Kumar",
+            "Parineeti Chopra",
+            "Aruna Bhatia"
+          ],
+          "duration": 180,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270106173000",
+          "description": "Based on an incredible true story of the Battle of Saragarhi in which an army of 21 Sikhs fought against 10,000 Afghans in 1897.",
+          "start_time": "2027-01-06T12:00:00Z",
+          "end_time": "2027-01-06T15:00:00Z",
+          "list_image": "ZeeAflamKesari1737550ab7b1657ecbb4c2aac664a4658dcf2e1.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamTajarraAlaAlHolm2158108df320e908cf14fc185d9ea94a2fe774f",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Tajarra' Ala Al Holm",
+          "title": "Tajarra' Ala Al Holm",
+          "tags": [
+            "Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270106203000",
+          "description": "Tajarra' Ala Al Holm",
+          "start_time": "2027-01-06T15:00:00Z",
+          "end_time": "2027-01-06T16:00:00Z",
+          "list_image": "ZeeAflamTajarraAlaAlHolm2158108df320e908cf14fc185d9ea94a2fe774f.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamAroosMumbai21017484788833251184fa88de393875ed0225e",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Aroos Mumbai",
+          "title": "Aroos Mumbai",
+          "tags": [
+            "Romance",
+            "Drama",
+            "Love Story",
+            "Marriage",
+            "Wedding",
+            "Family",
+            "Relationships",
+            "Mumbai",
+            "Indian Culture",
+            "Family Conflict",
+            "Emotional Conflict Drama"
+          ],
+          "duration": 60,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270106213000",
+          "description": "Wealthy businessman Yash disguises himself as an employee to expose fraud and falls for single mother Neha. When she discovers his identity, her trust is broken and she rejects him.",
+          "start_time": "2027-01-06T16:00:00Z",
+          "end_time": "2027-01-06T17:00:00Z",
+          "list_image": "ZeeAflamAroosMumbai21017484788833251184fa88de393875ed0225e.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        },
+        {
+          "image": {
+            "cover": "",
+            "list": "ZeeAflamRomanticComedy21996839be1760cf19074f2e8ce54839ea54fd67",
+            "in__cover": "",
+            "in__list": ""
+          },
+          "original_title": "Romantic Comedy 2",
+          "title": "Romantic Comedy 2",
+          "tags": [
+            "Comedy"
+          ],
+          "duration": 120,
+          "actors": [],
+          "asset_type": 10,
+          "id": "0-10-CHN-000050069-20270106223000",
+          "description": "Didem pursues boyfriend Cem for marriage using advice from a book. The tactics fail, highlighting Didem's struggles to get Cem to propose despite her efforts following the book's guidance.",
+          "start_time": "2027-01-06T17:00:00Z",
+          "end_time": "2027-01-06T19:00:00Z",
+          "list_image": "ZeeAflamRomanticComedy21996839be1760cf19074f2e8ce54839ea54fd67.jpg",
+          "licensing": {
+            "licensing_periods": []
+          },
+          "channel": {
+            "id": "0-9-zeeaflam"
+          },
+          "languages": [
+            "ar"
+          ],
+          "audio_languages": [
+            "ar"
+          ],
+          "genres": [
+            {
+              "id": "Film",
+              "value": "Film"
+            }
+          ]
+        }
+      ]
     },
     "0-9-zeeaction": {
       "meta": {
